@@ -1,0 +1,2 @@
+algorithm,gamma,alpha,epsilon,epsilon_decay,epsilon_min,epsilon_decay_rate,initial_q,planning_steps,kappa,max_steps,requested_episodes,early_stop,policy_stability,initial_state_mode
+Q_LEARNING,0.95,0.2,0.1,false,0.001,0.01,0.0,3,0.01,80,30000,true,true,ROUND_ROBIN

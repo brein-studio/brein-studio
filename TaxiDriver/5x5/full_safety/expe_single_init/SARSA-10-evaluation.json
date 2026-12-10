@@ -1,0 +1,480 @@
+{
+  "evaluation" : {
+    "algorithm" : "SARSA",
+    "gamma" : 0.9,
+    "seed" : 42,
+    "horizon" : 15,
+    "initialStates" : 1,
+    "unknown" : "UNIFORM",
+    "requestedEpisodes" : 10,
+    "cancelled" : false,
+    "meanReturn" : 306.9487020509002,
+    "sdReturn" : 0.0,
+    "ci95Low" : null,
+    "ci95High" : null,
+    "successRate" : 1.0,
+    "meanSuccessLength" : 12.0,
+    "deadlocks" : 0,
+    "stepLimits" : 0,
+    "incomplete" : 0,
+    "episodesWithUnknown" : 0,
+    "distinctUnknownStates" : 0,
+    "episodes" : [ {
+      "index" : 1,
+      "initial" : "0",
+      "outcome" : "GOAL",
+      "transitions" : 12,
+      "discountedReturn" : 306.9487020509002,
+      "unknownDecisions" : 0
+    }, {
+      "index" : 2,
+      "initial" : "0",
+      "outcome" : "GOAL",
+      "transitions" : 12,
+      "discountedReturn" : 306.9487020509002,
+      "unknownDecisions" : 0
+    }, {
+      "index" : 3,
+      "initial" : "0",
+      "outcome" : "GOAL",
+      "transitions" : 12,
+      "discountedReturn" : 306.9487020509002,
+      "unknownDecisions" : 0
+    }, {
+      "index" : 4,
+      "initial" : "0",
+      "outcome" : "GOAL",
+      "transitions" : 12,
+      "discountedReturn" : 306.9487020509002,
+      "unknownDecisions" : 0
+    }, {
+      "index" : 5,
+      "initial" : "0",
+      "outcome" : "GOAL",
+      "transitions" : 12,
+      "discountedReturn" : 306.9487020509002,
+      "unknownDecisions" : 0
+    }, {
+      "index" : 6,
+      "initial" : "0",
+      "outcome" : "GOAL",
+      "transitions" : 12,
+      "discountedReturn" : 306.9487020509002,
+      "unknownDecisions" : 0
+    }, {
+      "index" : 7,
+      "initial" : "0",
+      "outcome" : "GOAL",
+      "transitions" : 12,
+      "discountedReturn" : 306.9487020509002,
+      "unknownDecisions" : 0
+    }, {
+      "index" : 8,
+      "initial" : "0",
+      "outcome" : "GOAL",
+      "transitions" : 12,
+      "discountedReturn" : 306.9487020509002,
+      "unknownDecisions" : 0
+    }, {
+      "index" : 9,
+      "initial" : "0",
+      "outcome" : "GOAL",
+      "transitions" : 12,
+      "discountedReturn" : 306.9487020509002,
+      "unknownDecisions" : 0
+    }, {
+      "index" : 10,
+      "initial" : "0",
+      "outcome" : "GOAL",
+      "transitions" : 12,
+      "discountedReturn" : 306.9487020509002,
+      "unknownDecisions" : 0
+    } ]
+  },
+  "metadata" : {
+    "archiveLabel" : "SARSA #10",
+    "checkpointEvaluations" : [ ],
+    "checkpointsRequested" : false,
+    "simulationReference" : 306.94870205090007,
+    "trainingContext" : {
+      "session" : "ab8a118e-bcd8-4a53-a031-8ebdf73607ca",
+      "machine" : "/Users/idani/BRein/TaxiDriver/5x5/full_safety/TaxiDriver_5x5_FullSafety_SingleInit.mch",
+      "machineSha256" : "26dd86e97c119aec4ab75a42a161ec88d59af2501cb54513dcf693b64785fc07",
+      "annotation" : null,
+      "annotationSha256" : null,
+      "goal" : "delivered = 1",
+      "rewardMode" : "EMBEDDED",
+      "rewardName" : "reward",
+      "rewardExpression" : null,
+      "initialMode" : "FIXED"
+    },
+    "trainingMetrics" : {
+      "algorithm" : "SARSA",
+      "checkpointLimitReached" : false,
+      "distinctStates" : 43,
+      "episodes" : 501,
+      "goals" : 483,
+      "learnerMillis" : 20,
+      "learningCurve" : [ {
+        "episode" : 25,
+        "windowSuccessRate" : 0.36,
+        "meanReward" : 308.68,
+        "cumulativeRealTransitions" : 1292,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 50,
+        "windowSuccessRate" : 0.92,
+        "meanReward" : 898.84,
+        "cumulativeRealTransitions" : 1844,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 75,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.72,
+        "cumulativeRealTransitions" : 2176,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 100,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.56,
+        "cumulativeRealTransitions" : 2512,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 125,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.8,
+        "cumulativeRealTransitions" : 2842,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 150,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.32,
+        "cumulativeRealTransitions" : 3184,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 175,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 986.84,
+        "cumulativeRealTransitions" : 3538,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 200,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.72,
+        "cumulativeRealTransitions" : 3870,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 225,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.4,
+        "cumulativeRealTransitions" : 4210,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 250,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.8,
+        "cumulativeRealTransitions" : 4540,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 275,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.4,
+        "cumulativeRealTransitions" : 4880,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 300,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.08,
+        "cumulativeRealTransitions" : 5228,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 325,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 988.04,
+        "cumulativeRealTransitions" : 5552,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 350,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.16,
+        "cumulativeRealTransitions" : 5898,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 375,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 988.28,
+        "cumulativeRealTransitions" : 6216,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 400,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 986.52,
+        "cumulativeRealTransitions" : 6578,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 425,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 988.28,
+        "cumulativeRealTransitions" : 6896,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 450,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 988.28,
+        "cumulativeRealTransitions" : 7214,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 475,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 988.04,
+        "cumulativeRealTransitions" : 7538,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 500,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.0,
+        "cumulativeRealTransitions" : 7888,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 501,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 989.0,
+        "cumulativeRealTransitions" : 7900,
+        "cumulativePlanningUpdates" : 0
+      } ],
+      "parameters" : {
+        "alpha" : "0.25",
+        "convergenceEnabled" : "true",
+        "epsilon" : "0.1",
+        "epsilonDecay" : "false",
+        "epsilonDecayRate" : "0.001",
+        "epsilonMin" : "0.01",
+        "gamma" : "0.9",
+        "initialMode" : "FIXED",
+        "initialQ" : "-1.0",
+        "maxEpisodes" : "600",
+        "policyStabilityRequired" : "true",
+        "seed" : "42",
+        "stepsPerEpisode" : "60",
+        "transitionBudget" : "9223372036854775807"
+      },
+      "pipelineMillis" : 21,
+      "planningUpdates" : 0,
+      "realTransitions" : 7900,
+      "rollingCurve" : [ {
+        "episode" : 1,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 957.0,
+        "cumulativeRealTransitions" : 44,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 25,
+        "windowSuccessRate" : 0.36,
+        "meanReward" : 308.68,
+        "cumulativeRealTransitions" : 1292,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 50,
+        "windowSuccessRate" : 0.64,
+        "meanReward" : 603.76,
+        "cumulativeRealTransitions" : 1844,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 75,
+        "windowSuccessRate" : 0.76,
+        "meanReward" : 731.7466666666667,
+        "cumulativeRealTransitions" : 2176,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 100,
+        "windowSuccessRate" : 0.82,
+        "meanReward" : 795.7,
+        "cumulativeRealTransitions" : 2512,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 125,
+        "windowSuccessRate" : 0.98,
+        "meanReward" : 965.48,
+        "cumulativeRealTransitions" : 2842,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 150,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.6,
+        "cumulativeRealTransitions" : 3184,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 175,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.38,
+        "cumulativeRealTransitions" : 3538,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 200,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.42,
+        "cumulativeRealTransitions" : 3870,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 225,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.32,
+        "cumulativeRealTransitions" : 4210,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 250,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.44,
+        "cumulativeRealTransitions" : 4540,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 275,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.58,
+        "cumulativeRealTransitions" : 4880,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 300,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.42,
+        "cumulativeRealTransitions" : 5228,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 325,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.58,
+        "cumulativeRealTransitions" : 5552,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 350,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.42,
+        "cumulativeRealTransitions" : 5898,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 375,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.64,
+        "cumulativeRealTransitions" : 6216,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 400,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.5,
+        "cumulativeRealTransitions" : 6578,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 425,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.56,
+        "cumulativeRealTransitions" : 6896,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 450,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.84,
+        "cumulativeRealTransitions" : 7214,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 475,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.78,
+        "cumulativeRealTransitions" : 7538,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 500,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.9,
+        "cumulativeRealTransitions" : 7888,
+        "cumulativePlanningUpdates" : 0
+      }, {
+        "episode" : 501,
+        "windowSuccessRate" : 1.0,
+        "meanReward" : 987.9,
+        "cumulativeRealTransitions" : 7900,
+        "cumulativePlanningUpdates" : 0
+      } ],
+      "stability" : [ {
+        "episode" : 1,
+        "interactions" : 44,
+        "rewardCv" : 0.0,
+        "goalsInWindow" : 1,
+        "windowSize" : 1,
+        "rewardStable" : false,
+        "common" : 0,
+        "changed" : 0,
+        "added" : 21,
+        "removed" : 0,
+        "observed" : 21,
+        "matchingIntervals" : 0
+      }, {
+        "episode" : 101,
+        "interactions" : 2524,
+        "rewardCv" : 0.003979518473645634,
+        "goalsInWindow" : 20,
+        "windowSize" : 20,
+        "rewardStable" : true,
+        "common" : 21,
+        "changed" : 20,
+        "added" : 21,
+        "removed" : 0,
+        "observed" : 42,
+        "matchingIntervals" : 0
+      }, {
+        "episode" : 201,
+        "interactions" : 3882,
+        "rewardCv" : 0.002085402094589224,
+        "goalsInWindow" : 20,
+        "windowSize" : 20,
+        "rewardStable" : true,
+        "common" : 42,
+        "changed" : 0,
+        "added" : 0,
+        "removed" : 0,
+        "observed" : 42,
+        "matchingIntervals" : 1
+      }, {
+        "episode" : 301,
+        "interactions" : 5240,
+        "rewardCv" : 0.003390719459104663,
+        "goalsInWindow" : 20,
+        "windowSize" : 20,
+        "rewardStable" : true,
+        "common" : 42,
+        "changed" : 6,
+        "added" : 0,
+        "removed" : 0,
+        "observed" : 42,
+        "matchingIntervals" : 0
+      }, {
+        "episode" : 401,
+        "interactions" : 6590,
+        "rewardCv" : 0.003675917762690065,
+        "goalsInWindow" : 20,
+        "windowSize" : 20,
+        "rewardStable" : true,
+        "common" : 42,
+        "changed" : 0,
+        "added" : 0,
+        "removed" : 0,
+        "observed" : 42,
+        "matchingIntervals" : 1
+      }, {
+        "episode" : 501,
+        "interactions" : 7900,
+        "rewardCv" : 0.00168286545034807,
+        "goalsInWindow" : 20,
+        "windowSize" : 20,
+        "rewardStable" : true,
+        "common" : 42,
+        "changed" : 0,
+        "added" : 0,
+        "removed" : 0,
+        "observed" : 42,
+        "matchingIntervals" : 2
+      } ],
+      "stopReason" : "REWARD_AND_GREEDY_STABILITY",
+      "timestamp" : "2026-12-03T13:07:45.996334Z"
+    }
+  }
+}

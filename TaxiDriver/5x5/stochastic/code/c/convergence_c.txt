@@ -1,0 +1,10 @@
+Seed: 42
+training episodes=4501 interactions=85568 goals=4309 deadlocks=0 truncated=192 budget_stops=0 stop=REWARD_AND_GREEDY_STABILITY seconds=0.005033000
+Seed: 43
+training episodes=3701 interactions=74295 goals=3499 deadlocks=0 truncated=202 budget_stops=0 stop=REWARD_AND_GREEDY_STABILITY seconds=0.003284000
+Seed: 44
+training episodes=7101 interactions=122486 goals=6912 deadlocks=0 truncated=189 budget_stops=0 stop=REWARD_AND_GREEDY_STABILITY seconds=0.005284000
+Seed: 45
+training episodes=4401 interactions=84186 goals=4200 deadlocks=0 truncated=201 budget_stops=0 stop=REWARD_AND_GREEDY_STABILITY seconds=0.003726000
+Seed: 46
+training episodes=4401 interactions=84770 goals=4195 deadlocks=0 truncated=206 budget_stops=0 stop=REWARD_AND_GREEDY_STABILITY seconds=0.003823000

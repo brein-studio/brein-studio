@@ -1,0 +1,2 @@
+**/policy-evaluation.json filter=lfs diff=lfs merge=lfs -text
+**/policy-comparison.json filter=lfs diff=lfs merge=lfs -text

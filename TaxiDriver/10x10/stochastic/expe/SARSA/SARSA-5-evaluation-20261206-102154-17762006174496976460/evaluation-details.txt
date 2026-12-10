@@ -1,0 +1,11 @@
+Finite-horizon discounted simulation; no optimality claim
+Mean return: 310.67106793809114
+SD: 91.80129662468484
+Approx. 95% CI: [309.53308727528747, 311.8090486008948]
+Success rate: 1.0
+Deadlocks: 0
+Step limits: 0
+Incomplete: 0
+Episodes with unknown decisions: 0
+Distinct unknown states: 0
+Unknown strategy: UNIFORM

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 365" width="640" height="365">
+<rect x='0.000' y='0.000' width='640.000' height='365.000' fill='#ffffff'/>
+<text x='20.000' y='25.000' font-family='Arial, Helvetica, sans-serif' font-size='17' font-weight='bold' fill='#24364a'>Successful episode length</text>
+<text x='20.000' y='46.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Integer transitions; successful episodes only.</text>
+<text x='20.000' y='65.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Episodes</text>
+<line x1='209.424' y1='78.000' x2='209.424' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='204.224' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>50</text>
+<line x1='355.620' y1='78.000' x2='355.620' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='350.420' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>75</text>
+<line x1='501.815' y1='78.000' x2='501.815' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='494.015' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>100</text>
+<line x1='72.000' y1='310.000' x2='610.000' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='58.600' y='313.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>0</text>
+<line x1='72.000' y1='250.952' x2='610.000' y2='250.952' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='42.400' y='253.952' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>2000</text>
+<line x1='72.000' y1='191.904' x2='610.000' y2='191.904' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='42.400' y='194.904' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>4000</text>
+<line x1='72.000' y1='132.856' x2='610.000' y2='132.856' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='42.400' y='135.856' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>6000</text>
+<line x1='72.000' y1='78.000' x2='72.000' y2='310.000' stroke='#526579' stroke-width='1.000'/>
+<line x1='72.000' y1='310.000' x2='610.000' y2='310.000' stroke='#526579' stroke-width='1.000'/>
+<text x='72.000' y='350.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Number of transitions (integer bins)</text>
+<rect x='73.000' y='306.575' width='9.696' height='3.425' fill='#2463a6'/>
+<rect x='84.696' y='303.505' width='9.696' height='6.495' fill='#2463a6'/>
+<rect x='96.391' y='295.651' width='9.696' height='14.349' fill='#2463a6'/>
+<rect x='108.087' y='284.491' width='9.696' height='25.509' fill='#2463a6'/>
+<rect x='119.783' y='277.819' width='9.696' height='32.181' fill='#2463a6'/>
+<rect x='131.478' y='261.079' width='9.696' height='48.921' fill='#2463a6'/>
+<rect x='143.174' y='252.989' width='9.696' height='57.011' fill='#2463a6'/>
+<rect x='154.870' y='238.316' width='9.696' height='71.684' fill='#2463a6'/>
+<rect x='166.565' y='215.700' width='9.696' height='94.300' fill='#2463a6'/>
+<rect x='178.261' y='210.120' width='9.696' height='99.880' fill='#2463a6'/>
+<rect x='189.957' y='199.875' width='9.696' height='110.125' fill='#2463a6'/>
+<rect x='201.652' y='186.501' width='9.696' height='123.499' fill='#2463a6'/>
+<rect x='213.348' y='177.526' width='9.696' height='132.474' fill='#2463a6'/>
+<rect x='225.043' y='162.705' width='9.696' height='147.295' fill='#2463a6'/>
+<rect x='236.739' y='141.329' width='9.696' height='168.671' fill='#2463a6'/>
+<rect x='248.435' y='134.893' width='9.696' height='175.107' fill='#2463a6'/>
+<rect x='260.130' y='126.833' width='9.696' height='183.167' fill='#2463a6'/>
+<rect x='271.826' y='104.276' width='9.696' height='205.724' fill='#2463a6'/>
+<rect x='283.522' y='109.000' width='9.696' height='201.000' fill='#2463a6'/>
+<rect x='295.217' y='99.110' width='9.696' height='210.890' fill='#2463a6'/>
+<rect x='306.913' y='124.176' width='9.696' height='185.824' fill='#2463a6'/>
+<rect x='318.609' y='124.323' width='9.696' height='185.677' fill='#2463a6'/>
+<rect x='330.304' y='133.594' width='9.696' height='176.406' fill='#2463a6'/>
+<rect x='342.000' y='151.397' width='9.696' height='158.603' fill='#2463a6'/>
+<rect x='353.696' y='143.071' width='9.696' height='166.929' fill='#2463a6'/>
+<rect x='365.391' y='152.696' width='9.696' height='157.304' fill='#2463a6'/>
+<rect x='377.087' y='156.475' width='9.696' height='153.525' fill='#2463a6'/>
+<rect x='388.783' y='165.125' width='9.696' height='144.875' fill='#2463a6'/>
+<rect x='400.478' y='185.822' width='9.696' height='124.178' fill='#2463a6'/>
+<rect x='412.174' y='182.515' width='9.696' height='127.485' fill='#2463a6'/>
+<rect x='423.870' y='210.179' width='9.696' height='99.821' fill='#2463a6'/>
+<rect x='435.565' y='219.509' width='9.696' height='90.491' fill='#2463a6'/>
+<rect x='447.261' y='224.823' width='9.696' height='85.177' fill='#2463a6'/>
+<rect x='458.957' y='234.861' width='9.696' height='75.139' fill='#2463a6'/>
+<rect x='470.652' y='235.954' width='9.696' height='74.046' fill='#2463a6'/>
+<rect x='482.348' y='244.043' width='9.696' height='65.957' fill='#2463a6'/>
+<rect x='494.043' y='256.650' width='9.696' height='53.350' fill='#2463a6'/>
+<rect x='505.739' y='262.584' width='9.696' height='47.416' fill='#2463a6'/>
+<rect x='517.435' y='274.689' width='9.696' height='35.311' fill='#2463a6'/>
+<rect x='529.130' y='277.966' width='9.696' height='32.034' fill='#2463a6'/>
+<rect x='540.826' y='287.119' width='9.696' height='22.881' fill='#2463a6'/>
+<rect x='552.522' y='290.455' width='9.696' height='19.545' fill='#2463a6'/>
+<rect x='564.217' y='296.419' width='9.696' height='13.581' fill='#2463a6'/>
+<rect x='575.913' y='298.368' width='9.696' height='11.632' fill='#2463a6'/>
+<rect x='587.609' y='303.328' width='9.696' height='6.672' fill='#2463a6'/>
+<rect x='599.304' y='306.959' width='9.696' height='3.041' fill='#2463a6'/>
+<line x1='319.399' y1='78.000' x2='319.399' y2='310.000' stroke='#087f76' stroke-width='2.000'/>
+<circle cx='260.000' cy='61.000' r='4.000' fill='#087f76'/>
+<text x='270.000' y='65.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Mean 68.8062</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 365" width="640" height="365">
+<rect x='0.000' y='0.000' width='640.000' height='365.000' fill='#ffffff'/>
+<text x='20.000' y='25.000' font-family='Arial, Helvetica, sans-serif' font-size='17' font-weight='bold' fill='#24364a'>Largest certified gaps</text>
+<text x='20.000' y='46.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Certified suboptimal initial states.</text>
+<line x1='100.000' y1='76.000' x2='100.000' y2='305.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='97.400' y='322.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>0</text>
+<line x1='224.783' y1='76.000' x2='224.783' y2='305.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='219.583' y='322.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>50</text>
+<line x1='349.566' y1='76.000' x2='349.566' y2='305.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='341.766' y='322.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>100</text>
+<line x1='474.350' y1='76.000' x2='474.350' y2='305.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='466.550' y='322.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>150</text>
+<text x='20.000' y='87.633' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#24364a'>State #1310</text>
+<rect x='100.000' y='78.672' width='401.639' height='9.923' fill='#bd541b'/>
+<text x='508.639' y='87.633' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='bold' fill='#24364a'>160.93</text>
+<text x='20.000' y='102.900' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#24364a'>State #1300</text>
+<rect x='100.000' y='93.938' width='381.557' height='9.923' fill='#bd541b'/>
+<text x='488.557' y='102.900' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='bold' fill='#24364a'>152.89</text>
+<text x='20.000' y='118.167' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#24364a'>State #128</text>
+<rect x='100.000' y='109.205' width='169.273' height='9.923' fill='#bd541b'/>
+<text x='276.273' y='118.167' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='bold' fill='#24364a'>67.83</text>
+<text x='20.000' y='133.433' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#24364a'>State #878</text>
+<rect x='100.000' y='124.472' width='169.273' height='9.923' fill='#bd541b'/>
+<text x='276.273' y='133.433' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='bold' fill='#24364a'>67.83</text>
+<text x='20.000' y='148.700' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#24364a'>State #2028</text>
+<rect x='100.000' y='139.738' width='160.809' height='9.923' fill='#bd541b'/>
+<text x='267.809' y='148.700' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='bold' fill='#24364a'>64.44</text>
+<text x='20.000' y='163.967' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#24364a'>State #1285</text>
+<rect x='100.000' y='155.005' width='152.769' height='9.923' fill='#bd541b'/>
+<text x='259.769' y='163.967' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='bold' fill='#24364a'>61.21</text>
+<text x='20.000' y='179.233' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#24364a'>State #1995</text>
+<rect x='100.000' y='170.272' width='114.986' height='9.923' fill='#bd541b'/>
+<text x='221.986' y='179.233' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='bold' fill='#24364a'>46.07</text>
+<text x='20.000' y='194.500' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#24364a'>State #1994</text>
+<rect x='100.000' y='185.538' width='109.237' height='9.923' fill='#bd541b'/>
+<text x='216.237' y='194.500' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='bold' fill='#24364a'>43.77</text>
+<text x='20.000' y='209.767' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#24364a'>State #1957</text>
+<rect x='100.000' y='200.805' width='103.775' height='9.923' fill='#bd541b'/>
+<text x='210.775' y='209.767' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='bold' fill='#24364a'>41.58</text>
+<text x='20.000' y='225.033' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#24364a'>State #1993</text>
+<rect x='100.000' y='216.072' width='103.775' height='9.923' fill='#bd541b'/>
+<text x='210.775' y='225.033' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='bold' fill='#24364a'>41.58</text>
+<text x='20.000' y='240.300' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#24364a'>State #59</text>
+<rect x='100.000' y='231.338' width='98.586' height='9.923' fill='#bd541b'/>
+<text x='205.586' y='240.300' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='bold' fill='#24364a'>39.5</text>
+<text x='20.000' y='255.567' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#24364a'>State #126</text>
+<rect x='100.000' y='246.605' width='98.586' height='9.923' fill='#bd541b'/>
+<text x='205.586' y='255.567' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='bold' fill='#24364a'>39.5</text>
+<text x='20.000' y='270.833' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#24364a'>State #1256</text>
+<rect x='100.000' y='261.872' width='98.586' height='9.923' fill='#bd541b'/>
+<text x='205.586' y='270.833' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='bold' fill='#24364a'>39.5</text>
+<text x='20.000' y='286.100' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#24364a'>State #1947</text>
+<rect x='100.000' y='277.138' width='98.586' height='9.923' fill='#bd541b'/>
+<text x='205.586' y='286.100' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='bold' fill='#24364a'>39.5</text>
+<text x='20.000' y='301.367' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#24364a'>State #1992</text>
+<rect x='100.000' y='292.405' width='98.586' height='9.923' fill='#bd541b'/>
+<text x='205.586' y='301.367' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='bold' fill='#24364a'>39.5</text>
+<line x1='100.000' y1='305.000' x2='590.000' y2='305.000' stroke='#526579' stroke-width='1.000'/>
+<text x='100.000' y='350.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Optimality gap (V* - Vpi)</text>
+<rect x='0.000' y='30.000' width='640.000' height='24.000' fill='#ffffff'/>
+<text x='20.000' y='46.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Top 15 of 50 certified suboptimal initial states</text>
+</svg>

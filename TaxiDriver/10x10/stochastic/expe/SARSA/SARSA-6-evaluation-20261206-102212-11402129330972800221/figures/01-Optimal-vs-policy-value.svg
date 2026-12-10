@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 365" width="640" height="365">
+<rect x='0.000' y='0.000' width='640.000' height='365.000' fill='#ffffff'/>
+<text x='20.000' y='25.000' font-family='Arial, Helvetica, sans-serif' font-size='17' font-weight='bold' fill='#24364a'>Optimal vs. policy value</text>
+<text x='20.000' y='46.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Paired discounted values at enumerated initial states.</text>
+<text x='20.000' y='65.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Policy value Vpi(s0)</text>
+<line x1='116.418' y1='78.000' x2='116.418' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='108.618' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>200</text>
+<line x1='161.730' y1='78.000' x2='161.730' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='153.930' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>300</text>
+<line x1='207.041' y1='78.000' x2='207.041' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='199.241' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>400</text>
+<line x1='252.352' y1='78.000' x2='252.352' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='244.552' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>500</text>
+<line x1='297.663' y1='78.000' x2='297.663' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='289.863' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>600</text>
+<line x1='72.000' y1='265.582' x2='304.000' y2='265.582' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='47.800' y='268.582' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>200</text>
+<line x1='72.000' y1='220.270' x2='304.000' y2='220.270' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='47.800' y='223.270' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>300</text>
+<line x1='72.000' y1='174.959' x2='304.000' y2='174.959' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='47.800' y='177.959' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>400</text>
+<line x1='72.000' y1='129.648' x2='304.000' y2='129.648' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='47.800' y='132.648' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>500</text>
+<line x1='72.000' y1='84.337' x2='304.000' y2='84.337' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='47.800' y='87.337' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>600</text>
+<line x1='72.000' y1='78.000' x2='72.000' y2='310.000' stroke='#526579' stroke-width='1.000'/>
+<line x1='72.000' y1='310.000' x2='304.000' y2='310.000' stroke='#526579' stroke-width='1.000'/>
+<text x='72.000' y='350.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Optimal value V*(s0)</text>
+<line x1='72.000' y1='310.000' x2='304.000' y2='78.000' stroke='#7b8794' stroke-width='1.300'/>
+<circle cx='115.934' cy='266.066' r='3.800' fill='#087f76'/>
+<circle cx='121.155' cy='260.845' r='3.800' fill='#087f76'/>
+<circle cx='126.651' cy='255.349' r='3.800' fill='#087f76'/>
+<circle cx='132.436' cy='249.564' r='3.800' fill='#087f76'/>
+<circle cx='138.526' cy='255.349' r='3.800' fill='#bd541b'/>
+<circle cx='144.936' cy='260.845' r='3.800' fill='#bd541b'/>
+<circle cx='151.684' cy='230.316' r='3.800' fill='#087f76'/>
+<circle cx='158.786' cy='223.214' r='3.800' fill='#087f76'/>
+<circle cx='166.263' cy='215.737' r='3.800' fill='#087f76'/>
+<circle cx='138.526' cy='243.474' r='3.800' fill='#087f76'/>
+<circle cx='144.936' cy='249.564' r='3.800' fill='#bd541b'/>
+<circle cx='151.684' cy='255.349' r='3.800' fill='#bd541b'/>
+<circle cx='158.786' cy='237.064' r='3.800' fill='#bd541b'/>
+<circle cx='174.133' cy='207.867' r='3.800' fill='#087f76'/>
+<circle cx='166.263' cy='230.316' r='3.800' fill='#bd541b'/>
+<circle cx='144.936' cy='237.064' r='3.800' fill='#087f76'/>
+<circle cx='182.417' cy='199.583' r='3.800' fill='#087f76'/>
+<circle cx='174.133' cy='223.214' r='3.800' fill='#bd541b'/>
+<circle cx='191.137' cy='190.863' r='3.800' fill='#087f76'/>
+<circle cx='200.316' cy='181.684' r='3.800' fill='#087f76'/>
+<circle cx='151.684' cy='243.474' r='3.800' fill='#bd541b'/>
+<circle cx='182.417' cy='215.737' r='3.800' fill='#bd541b'/>
+<circle cx='191.137' cy='207.867' r='3.800' fill='#bd541b'/>
+<circle cx='209.978' cy='172.022' r='3.800' fill='#087f76'/>
+<circle cx='182.417' cy='230.316' r='3.800' fill='#bd541b'/>
+<circle cx='220.149' cy='161.851' r='3.800' fill='#087f76'/>
+<circle cx='230.855' cy='151.145' r='3.800' fill='#087f76'/>
+<circle cx='242.125' cy='139.875' r='3.800' fill='#087f76'/>
+<circle cx='253.987' cy='128.013' r='3.800' fill='#087f76'/>
+<circle cx='266.474' cy='115.526' r='3.800' fill='#087f76'/>
+<circle cx='293.455' cy='88.545' r='3.800' fill='#087f76'/>
+<circle cx='279.619' cy='102.381' r='3.800' fill='#087f76'/>
+<circle cx='230.855' cy='172.022' r='3.800' fill='#bd541b'/>
+<circle cx='110.974' cy='271.026' r='3.800' fill='#087f76'/>
+<circle cx='106.262' cy='275.738' r='3.800' fill='#087f76'/>
+<circle cx='101.786' cy='280.214' r='3.800' fill='#087f76'/>
+<circle cx='97.533' cy='284.467' r='3.800' fill='#087f76'/>
+<circle cx='93.493' cy='288.507' r='3.800' fill='#087f76'/>
+<circle cx='126.651' cy='266.066' r='3.800' fill='#bd541b'/>
+<circle cx='121.155' cy='271.026' r='3.800' fill='#bd541b'/>
+<circle cx='209.978' cy='190.863' r='3.800' fill='#bd541b'/>
+<circle cx='132.436' cy='260.845' r='3.800' fill='#bd541b'/>
+<circle cx='138.526' cy='266.066' r='3.800' fill='#bd541b'/>
+<circle cx='132.436' cy='271.026' r='3.800' fill='#bd541b'/>
+<circle cx='115.934' cy='275.738' r='3.800' fill='#bd541b'/>
+<circle cx='110.974' cy='280.214' r='3.800' fill='#bd541b'/>
+<circle cx='121.155' cy='280.214' r='3.800' fill='#bd541b'/>
+<circle cx='126.651' cy='275.738' r='3.800' fill='#bd541b'/>
+<circle cx='89.655' cy='292.345' r='3.800' fill='#087f76'/>
+<circle cx='115.934' cy='284.467' r='3.800' fill='#bd541b'/>
+<circle cx='86.009' cy='295.991' r='3.800' fill='#087f76'/>
+<circle cx='200.316' cy='199.583' r='3.800' fill='#bd541b'/>
+<circle cx='191.137' cy='223.214' r='3.800' fill='#bd541b'/>
+<circle cx='166.263' cy='243.474' r='3.800' fill='#bd541b'/>
+<circle cx='220.149' cy='181.684' r='3.800' fill='#bd541b'/>
+<circle cx='200.316' cy='215.737' r='3.800' fill='#bd541b'/>
+<circle cx='158.786' cy='249.564' r='3.800' fill='#bd541b'/>
+<circle cx='89.655' cy='299.455' r='3.800' fill='#bd541b'/>
+<circle cx='106.262' cy='284.467' r='3.800' fill='#bd541b'/>
+<circle cx='110.974' cy='288.507' r='3.800' fill='#bd541b'/>
+<circle cx='242.125' cy='161.851' r='3.800' fill='#bd541b'/>
+<circle cx='97.533' cy='292.345' r='3.800' fill='#bd541b'/>
+<circle cx='174.133' cy='237.064' r='3.800' fill='#bd541b'/>
+<circle cx='337.000' cy='104.000' r='4.000' fill='#087f76'/>
+<text x='347.000' y='108.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Within tolerance</text>
+<circle cx='337.000' cy='128.000' r='4.000' fill='#bd541b'/>
+<text x='347.000' y='132.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Suboptimal</text>
+<circle cx='337.000' cy='152.000' r='4.000' fill='#7b8794'/>
+<text x='347.000' y='156.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Numerically uncertain</text>
+<text x='337.000' y='184.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Diagonal: Vpi = V*</text>
+<text x='337.000' y='208.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Undefined values excluded</text>
+<text x='337.000' y='232.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Nearby points grouped</text>
+</svg>

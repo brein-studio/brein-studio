@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 365" width="640" height="365">
+<rect x='0.000' y='0.000' width='640.000' height='365.000' fill='#ffffff'/>
+<text x='20.000' y='25.000' font-family='Arial, Helvetica, sans-serif' font-size='17' font-weight='bold' fill='#24364a'>Optimal vs. policy value</text>
+<text x='20.000' y='46.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Paired discounted values at enumerated initial states.</text>
+<text x='20.000' y='65.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Policy value Vpi(s0)</text>
+<line x1='96.387' y1='78.000' x2='96.387' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='93.787' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>0</text>
+<line x1='135.992' y1='78.000' x2='135.992' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='130.792' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>50</text>
+<line x1='175.597' y1='78.000' x2='175.597' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='167.797' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>100</text>
+<line x1='215.203' y1='78.000' x2='215.203' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='207.403' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>150</text>
+<line x1='254.808' y1='78.000' x2='254.808' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='247.008' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>200</text>
+<line x1='294.413' y1='78.000' x2='294.413' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='286.613' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>250</text>
+<line x1='72.000' y1='285.613' x2='304.000' y2='285.613' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='58.600' y='288.613' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>0</text>
+<line x1='72.000' y1='246.008' x2='304.000' y2='246.008' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='53.200' y='249.008' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>50</text>
+<line x1='72.000' y1='206.403' x2='304.000' y2='206.403' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='47.800' y='209.403' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>100</text>
+<line x1='72.000' y1='166.797' x2='304.000' y2='166.797' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='47.800' y='169.797' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>150</text>
+<line x1='72.000' y1='127.192' x2='304.000' y2='127.192' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='47.800' y='130.192' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>200</text>
+<line x1='72.000' y1='87.587' x2='304.000' y2='87.587' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='47.800' y='90.587' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>250</text>
+<line x1='72.000' y1='78.000' x2='72.000' y2='310.000' stroke='#526579' stroke-width='1.000'/>
+<line x1='72.000' y1='310.000' x2='304.000' y2='310.000' stroke='#526579' stroke-width='1.000'/>
+<text x='72.000' y='350.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Optimal value V*(s0)</text>
+<line x1='72.000' y1='310.000' x2='304.000' y2='78.000' stroke='#7b8794' stroke-width='1.300'/>
+<circle cx='88.535' cy='293.465' r='3.800' fill='#087f76'/>
+<circle cx='89.864' cy='292.136' r='3.800' fill='#087f76'/>
+<circle cx='91.986' cy='291.130' r='3.800' fill='#bd541b'/>
+<circle cx='92.588' cy='289.412' r='3.800' fill='#087f76'/>
+<circle cx='94.591' cy='287.409' r='3.800' fill='#087f76'/>
+<circle cx='95.330' cy='288.111' r='3.800' fill='#bd541b'/>
+<circle cx='97.790' cy='284.210' r='3.800' fill='#087f76'/>
+<circle cx='99.653' cy='284.210' r='3.800' fill='#bd541b'/>
+<circle cx='102.831' cy='279.169' r='3.800' fill='#087f76'/>
+<circle cx='105.239' cy='276.761' r='3.800' fill='#087f76'/>
+<circle cx='107.907' cy='274.093' r='3.800' fill='#087f76'/>
+<circle cx='110.863' cy='271.137' r='3.800' fill='#087f76'/>
+<circle cx='112.458' cy='272.653' r='3.800' fill='#bd541b'/>
+<circle cx='114.138' cy='267.862' r='3.800' fill='#087f76'/>
+<circle cx='99.653' cy='282.347' r='3.800' fill='#087f76'/>
+<circle cx='102.831' cy='285.072' r='3.800' fill='#bd541b'/>
+<circle cx='115.906' cy='266.094' r='3.800' fill='#087f76'/>
+<circle cx='117.767' cy='264.233' r='3.800' fill='#087f76'/>
+<circle cx='102.831' cy='281.341' r='3.800' fill='#bd541b'/>
+<circle cx='119.726' cy='262.274' r='3.800' fill='#087f76'/>
+<circle cx='107.907' cy='283.302' r='3.800' fill='#bd541b'/>
+<circle cx='121.788' cy='264.233' r='3.800' fill='#bd541b'/>
+<circle cx='123.959' cy='258.041' r='3.800' fill='#087f76'/>
+<circle cx='126.244' cy='255.756' r='3.800' fill='#087f76'/>
+<circle cx='128.649' cy='253.351' r='3.800' fill='#087f76'/>
+<circle cx='131.181' cy='250.819' r='3.800' fill='#087f76'/>
+<circle cx='133.846' cy='248.154' r='3.800' fill='#087f76'/>
+<circle cx='114.138' cy='274.093' r='3.800' fill='#bd541b'/>
+<circle cx='123.959' cy='262.274' r='3.800' fill='#bd541b'/>
+<circle cx='136.651' cy='245.349' r='3.800' fill='#087f76'/>
+<circle cx='109.347' cy='277.996' r='3.800' fill='#bd541b'/>
+<circle cx='128.649' cy='258.041' r='3.800' fill='#bd541b'/>
+<circle cx='131.181' cy='255.756' r='3.800' fill='#bd541b'/>
+<circle cx='139.604' cy='242.396' r='3.800' fill='#087f76'/>
+<circle cx='117.767' cy='271.137' r='3.800' fill='#bd541b'/>
+<circle cx='142.713' cy='239.287' r='3.800' fill='#087f76'/>
+<circle cx='145.984' cy='236.016' r='3.800' fill='#087f76'/>
+<circle cx='96.928' cy='286.670' r='3.800' fill='#bd541b'/>
+<circle cx='149.429' cy='232.571' r='3.800' fill='#087f76'/>
+<circle cx='153.054' cy='228.946' r='3.800' fill='#087f76'/>
+<circle cx='156.870' cy='225.130' r='3.800' fill='#087f76'/>
+<circle cx='160.887' cy='221.113' r='3.800' fill='#087f76'/>
+<circle cx='165.116' cy='216.884' r='3.800' fill='#087f76'/>
+<circle cx='169.567' cy='212.433' r='3.800' fill='#087f76'/>
+<circle cx='139.604' cy='248.154' r='3.800' fill='#bd541b'/>
+<circle cx='142.713' cy='245.349' r='3.800' fill='#bd541b'/>
+<circle cx='174.252' cy='207.748' r='3.800' fill='#087f76'/>
+<circle cx='179.184' cy='202.816' r='3.800' fill='#087f76'/>
+<circle cx='184.376' cy='197.624' r='3.800' fill='#087f76'/>
+<circle cx='189.841' cy='192.159' r='3.800' fill='#087f76'/>
+<circle cx='195.593' cy='186.407' r='3.800' fill='#087f76'/>
+<circle cx='201.648' cy='180.352' r='3.800' fill='#087f76'/>
+<circle cx='208.022' cy='173.978' r='3.800' fill='#087f76'/>
+<circle cx='214.731' cy='167.269' r='3.800' fill='#087f76'/>
+<circle cx='221.794' cy='160.206' r='3.800' fill='#087f76'/>
+<circle cx='229.228' cy='152.772' r='3.800' fill='#087f76'/>
+<circle cx='115.906' cy='269.542' r='3.800' fill='#bd541b'/>
+<circle cx='123.959' cy='266.094' r='3.800' fill='#bd541b'/>
+<circle cx='126.244' cy='267.862' r='3.800' fill='#bd541b'/>
+<circle cx='133.846' cy='253.351' r='3.800' fill='#bd541b'/>
+<circle cx='136.651' cy='250.819' r='3.800' fill='#bd541b'/>
+<circle cx='145.984' cy='242.396' r='3.800' fill='#bd541b'/>
+<circle cx='149.429' cy='239.287' r='3.800' fill='#bd541b'/>
+<circle cx='153.054' cy='236.016' r='3.800' fill='#bd541b'/>
+<circle cx='160.887' cy='228.946' r='3.800' fill='#bd541b'/>
+<circle cx='165.116' cy='225.130' r='3.800' fill='#bd541b'/>
+<circle cx='169.567' cy='221.113' r='3.800' fill='#bd541b'/>
+<circle cx='174.252' cy='216.884' r='3.800' fill='#bd541b'/>
+<circle cx='179.184' cy='212.433' r='3.800' fill='#bd541b'/>
+<circle cx='184.376' cy='207.748' r='3.800' fill='#bd541b'/>
+<circle cx='189.841' cy='202.816' r='3.800' fill='#bd541b'/>
+<circle cx='237.053' cy='144.947' r='3.800' fill='#087f76'/>
+<circle cx='253.961' cy='128.039' r='3.800' fill='#087f76'/>
+<circle cx='245.290' cy='136.710' r='3.800' fill='#087f76'/>
+<circle cx='133.846' cy='258.041' r='3.800' fill='#bd541b'/>
+<circle cx='117.767' cy='274.093' r='3.800' fill='#bd541b'/>
+<circle cx='101.717' cy='282.347' r='3.800' fill='#bd541b'/>
+<circle cx='142.713' cy='250.819' r='3.800' fill='#bd541b'/>
+<circle cx='139.604' cy='253.351' r='3.800' fill='#bd541b'/>
+<circle cx='87.395' cy='295.273' r='3.800' fill='#bd541b'/>
+<circle cx='87.053' cy='294.947' r='3.800' fill='#087f76'/>
+<circle cx='84.442' cy='297.558' r='3.800' fill='#087f76'/>
+<circle cx='90.354' cy='292.602' r='3.800' fill='#bd541b'/>
+<circle cx='92.588' cy='292.602' r='3.800' fill='#bd541b'/>
+<circle cx='97.790' cy='288.778' r='3.800' fill='#bd541b'/>
+<circle cx='142.713' cy='255.756' r='3.800' fill='#bd541b'/>
+<circle cx='84.062' cy='298.281' r='3.800' fill='#bd541b'/>
+<circle cx='102.831' cy='288.111' r='3.800' fill='#bd541b'/>
+<circle cx='100.659' cy='292.602' r='3.800' fill='#bd541b'/>
+<circle cx='123.959' cy='272.653' r='3.800' fill='#bd541b'/>
+<circle cx='128.649' cy='272.653' r='3.800' fill='#bd541b'/>
+<circle cx='128.649' cy='266.094' r='3.800' fill='#bd541b'/>
+<circle cx='149.429' cy='245.349' r='3.800' fill='#bd541b'/>
+<circle cx='165.116' cy='232.571' r='3.800' fill='#bd541b'/>
+<circle cx='169.567' cy='228.946' r='3.800' fill='#bd541b'/>
+<circle cx='156.870' cy='239.287' r='3.800' fill='#bd541b'/>
+<circle cx='149.429' cy='250.819' r='3.800' fill='#bd541b'/>
+<circle cx='208.022' cy='186.407' r='3.800' fill='#bd541b'/>
+<circle cx='201.648' cy='192.159' r='3.800' fill='#bd541b'/>
+<circle cx='195.593' cy='197.624' r='3.800' fill='#bd541b'/>
+<circle cx='221.794' cy='173.978' r='3.800' fill='#bd541b'/>
+<circle cx='214.731' cy='180.352' r='3.800' fill='#bd541b'/>
+<circle cx='189.841' cy='212.433' r='3.800' fill='#bd541b'/>
+<circle cx='184.376' cy='216.884' r='3.800' fill='#bd541b'/>
+<circle cx='179.184' cy='221.113' r='3.800' fill='#bd541b'/>
+<circle cx='174.252' cy='225.130' r='3.800' fill='#bd541b'/>
+<circle cx='160.887' cy='236.016' r='3.800' fill='#bd541b'/>
+<circle cx='263.088' cy='118.912' r='3.800' fill='#087f76'/>
+<circle cx='221.794' cy='186.407' r='3.800' fill='#bd541b'/>
+<circle cx='208.022' cy='197.624' r='3.800' fill='#bd541b'/>
+<circle cx='201.648' cy='202.816' r='3.800' fill='#bd541b'/>
+<circle cx='195.593' cy='207.748' r='3.800' fill='#bd541b'/>
+<circle cx='189.841' cy='221.113' r='3.800' fill='#bd541b'/>
+<circle cx='179.184' cy='228.946' r='3.800' fill='#bd541b'/>
+<circle cx='174.252' cy='232.571' r='3.800' fill='#bd541b'/>
+<circle cx='169.567' cy='236.016' r='3.800' fill='#bd541b'/>
+<circle cx='165.116' cy='239.287' r='3.800' fill='#bd541b'/>
+<circle cx='156.870' cy='245.349' r='3.800' fill='#bd541b'/>
+<circle cx='153.054' cy='248.154' r='3.800' fill='#bd541b'/>
+<circle cx='139.604' cy='258.041' r='3.800' fill='#bd541b'/>
+<circle cx='272.696' cy='109.304' r='3.800' fill='#087f76'/>
+<circle cx='169.567' cy='242.396' r='3.800' fill='#bd541b'/>
+<circle cx='160.887' cy='248.154' r='3.800' fill='#bd541b'/>
+<circle cx='142.713' cy='260.212' r='3.800' fill='#bd541b'/>
+<circle cx='133.846' cy='266.094' r='3.800' fill='#bd541b'/>
+<circle cx='128.649' cy='269.542' r='3.800' fill='#bd541b'/>
+<circle cx='293.455' cy='88.545' r='3.800' fill='#087f76'/>
+<circle cx='282.809' cy='99.191' r='3.800' fill='#087f76'/>
+<circle cx='136.651' cy='267.862' r='3.800' fill='#bd541b'/>
+<circle cx='229.228' cy='167.269' r='3.800' fill='#bd541b'/>
+<circle cx='337.000' cy='104.000' r='4.000' fill='#087f76'/>
+<text x='347.000' y='108.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Within tolerance</text>
+<circle cx='337.000' cy='128.000' r='4.000' fill='#bd541b'/>
+<text x='347.000' y='132.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Suboptimal</text>
+<circle cx='337.000' cy='152.000' r='4.000' fill='#7b8794'/>
+<text x='347.000' y='156.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Numerically uncertain</text>
+<text x='337.000' y='184.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Diagonal: Vpi = V*</text>
+<text x='337.000' y='208.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Undefined values excluded</text>
+<text x='337.000' y='232.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Nearby points grouped</text>
+</svg>

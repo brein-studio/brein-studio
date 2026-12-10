@@ -1,0 +1,44 @@
+{
+  "activations": [
+    {
+      "id": "south",
+      "execute": "south",
+      "probabilisticVariables": {
+        "blocked": {
+          "TRUE": "0.8",
+          "FALSE": "0.2"
+        }
+      }
+    },
+    {
+      "id": "north",
+      "execute": "north",
+      "probabilisticVariables": {
+        "blocked": {
+          "TRUE": "0.8",
+          "FALSE": "0.2"
+        }
+      }
+    },
+    {
+      "id": "east",
+      "execute": "east",
+      "probabilisticVariables": {
+        "blocked": {
+          "TRUE": "0.8",
+          "FALSE": "0.2"
+        }
+      }
+    },
+    {
+      "id": "west",
+      "execute": "west",
+      "probabilisticVariables": {
+        "blocked": {
+          "TRUE": "0.8",
+          "FALSE": "0.2"
+        }
+      }
+    }
+  ]
+}

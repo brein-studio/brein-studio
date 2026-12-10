@@ -1,0 +1,58 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 640 365] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1556 >>
+stream
+1.000 1.000 1.000 rg 0.000 0.000 640.000 365.000 re f
+0.141 0.212 0.290 rg BT /F2 17 Tf 20.000 340.000 Td (Suboptimal gaps only) Tj ET
+0.322 0.396 0.475 rg BT /F1 11 Tf 20.000 319.000 Td (Certified suboptimal states; near-zero and undefined values excluded.) Tj ET
+0.322 0.396 0.475 rg BT /F1 11 Tf 20.000 300.000 Td (Initial states) Tj ET
+0.890 0.914 0.937 RG 0.700 w 145.099 287.000 m 145.099 55.000 l S
+0.322 0.396 0.475 rg BT /F1 10 Tf 139.899 38.000 Td (50) Tj ET
+0.890 0.914 0.937 RG 0.700 w 266.873 287.000 m 266.873 55.000 l S
+0.322 0.396 0.475 rg BT /F1 10 Tf 256.473 38.000 Td (52.5) Tj ET
+0.890 0.914 0.937 RG 0.700 w 388.646 287.000 m 388.646 55.000 l S
+0.322 0.396 0.475 rg BT /F1 10 Tf 383.446 38.000 Td (55) Tj ET
+0.890 0.914 0.937 RG 0.700 w 510.419 287.000 m 510.419 55.000 l S
+0.322 0.396 0.475 rg BT /F1 10 Tf 500.019 38.000 Td (57.5) Tj ET
+0.890 0.914 0.937 RG 0.700 w 72.000 55.000 m 610.000 55.000 l S
+0.322 0.396 0.475 rg BT /F1 10 Tf 58.600 52.000 Td (0) Tj ET
+0.890 0.914 0.937 RG 0.700 w 72.000 171.000 m 610.000 171.000 l S
+0.322 0.396 0.475 rg BT /F1 10 Tf 58.600 168.000 Td (1) Tj ET
+0.890 0.914 0.937 RG 0.700 w 72.000 287.000 m 610.000 287.000 l S
+0.322 0.396 0.475 rg BT /F1 10 Tf 58.600 284.000 Td (2) Tj ET
+0.322 0.396 0.475 RG 1.000 w 72.000 287.000 m 72.000 55.000 l S
+0.322 0.396 0.475 RG 1.000 w 72.000 55.000 m 610.000 55.000 l S
+0.322 0.396 0.475 rg BT /F1 11 Tf 72.000 15.000 Td (Optimality gap) Tj ET
+0.141 0.388 0.651 rg 73.000 55.000 267.000 116.000 re f
+0.141 0.388 0.651 rg 342.000 55.000 267.000 116.000 re f
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2003
+%%EOF

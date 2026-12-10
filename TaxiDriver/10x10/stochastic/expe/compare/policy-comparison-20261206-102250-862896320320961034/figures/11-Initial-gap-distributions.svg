@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 365" width="640" height="365">
+<rect x='0.000' y='0.000' width='640.000' height='365.000' fill='#ffffff'/>
+<text x='20.000' y='25.000' font-family='Arial, Helvetica, sans-serif' font-size='17' font-weight='bold' fill='#24364a'>Initial gap distributions</text>
+<text x='20.000' y='46.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Defined gaps only; shared bins</text>
+<text x='20.000' y='65.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Relative frequency (%)</text>
+<line x1='72.000' y1='78.000' x2='72.000' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='69.400' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>0</text>
+<line x1='239.148' y1='78.000' x2='239.148' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='233.948' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>50</text>
+<line x1='406.297' y1='78.000' x2='406.297' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='398.497' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>100</text>
+<line x1='573.445' y1='78.000' x2='573.445' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='565.645' y='327.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>150</text>
+<line x1='72.000' y1='310.000' x2='610.000' y2='310.000' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='58.600' y='313.000' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>0</text>
+<line x1='72.000' y1='255.511' x2='610.000' y2='255.511' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='53.200' y='258.511' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>25</text>
+<line x1='72.000' y1='201.023' x2='610.000' y2='201.023' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='53.200' y='204.023' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>50</text>
+<line x1='72.000' y1='146.534' x2='610.000' y2='146.534' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='53.200' y='149.534' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>75</text>
+<line x1='72.000' y1='92.046' x2='610.000' y2='92.046' stroke='#e3e9ef' stroke-width='0.700'/>
+<text x='47.800' y='95.046' font-family='Arial, Helvetica, sans-serif' font-size='10' font-weight='normal' fill='#526579'>100</text>
+<line x1='72.000' y1='78.000' x2='72.000' y2='310.000' stroke='#526579' stroke-width='1.000'/>
+<line x1='72.000' y1='310.000' x2='610.000' y2='310.000' stroke='#526579' stroke-width='1.000'/>
+<text x='72.000' y='350.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>Optimality gap</text>
+<circle cx='270.000' cy='61.000' r='4.000' fill='#2463a6'/>
+<text x='280.000' y='65.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>QL #2</text>
+<rect x='73.494' y='102.857' width='12.450' height='207.143' fill='#2463a6'/>
+<rect x='103.383' y='310.000' width='12.450' height='0.000' fill='#2463a6'/>
+<rect x='133.272' y='307.838' width='12.450' height='2.162' fill='#2463a6'/>
+<rect x='163.161' y='305.676' width='12.450' height='4.324' fill='#2463a6'/>
+<rect x='193.050' y='307.189' width='12.450' height='2.811' fill='#2463a6'/>
+<rect x='222.939' y='309.784' width='12.450' height='0.216' fill='#2463a6'/>
+<rect x='252.828' y='309.784' width='12.450' height='0.216' fill='#2463a6'/>
+<rect x='282.717' y='309.351' width='12.450' height='0.649' fill='#2463a6'/>
+<rect x='312.606' y='310.000' width='12.450' height='0.000' fill='#2463a6'/>
+<rect x='342.494' y='310.000' width='12.450' height='0.000' fill='#2463a6'/>
+<rect x='372.383' y='310.000' width='12.450' height='0.000' fill='#2463a6'/>
+<rect x='402.272' y='310.000' width='12.450' height='0.000' fill='#2463a6'/>
+<rect x='432.161' y='310.000' width='12.450' height='0.000' fill='#2463a6'/>
+<rect x='462.050' y='310.000' width='12.450' height='0.000' fill='#2463a6'/>
+<rect x='491.939' y='310.000' width='12.450' height='0.000' fill='#2463a6'/>
+<rect x='521.828' y='310.000' width='12.450' height='0.000' fill='#2463a6'/>
+<rect x='551.717' y='310.000' width='12.450' height='0.000' fill='#2463a6'/>
+<rect x='581.606' y='309.568' width='12.450' height='0.432' fill='#2463a6'/>
+<circle cx='354.000' cy='61.000' r='4.000' fill='#bd541b'/>
+<text x='364.000' y='65.000' font-family='Arial, Helvetica, sans-serif' font-size='11' font-weight='normal' fill='#526579'>SARSA #6</text>
+<rect x='86.944' y='116.912' width='12.450' height='193.088' fill='#bd541b'/>
+<rect x='116.833' y='309.568' width='12.450' height='0.432' fill='#bd541b'/>
+<rect x='146.722' y='305.027' width='12.450' height='4.973' fill='#bd541b'/>
+<rect x='176.611' y='300.054' width='12.450' height='9.946' fill='#bd541b'/>
+<rect x='206.500' y='305.459' width='12.450' height='4.541' fill='#bd541b'/>
+<rect x='236.389' y='307.622' width='12.450' height='2.378' fill='#bd541b'/>
+<rect x='266.278' y='308.919' width='12.450' height='1.081' fill='#bd541b'/>
+<rect x='296.167' y='308.703' width='12.450' height='1.297' fill='#bd541b'/>
+<rect x='326.056' y='309.784' width='12.450' height='0.216' fill='#bd541b'/>
+<rect x='355.944' y='310.000' width='12.450' height='0.000' fill='#bd541b'/>
+<rect x='385.833' y='310.000' width='12.450' height='0.000' fill='#bd541b'/>
+<rect x='415.722' y='310.000' width='12.450' height='0.000' fill='#bd541b'/>
+<rect x='445.611' y='310.000' width='12.450' height='0.000' fill='#bd541b'/>
+<rect x='475.500' y='310.000' width='12.450' height='0.000' fill='#bd541b'/>
+<rect x='505.389' y='310.000' width='12.450' height='0.000' fill='#bd541b'/>
+<rect x='535.278' y='310.000' width='12.450' height='0.000' fill='#bd541b'/>
+<rect x='565.167' y='310.000' width='12.450' height='0.000' fill='#bd541b'/>
+<rect x='595.056' y='310.000' width='12.450' height='0.000' fill='#bd541b'/>
+<line x1='78.662' y1='78.000' x2='78.662' y2='84.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='88.000' x2='78.662' y2='94.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='98.000' x2='78.662' y2='104.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='108.000' x2='78.662' y2='114.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='118.000' x2='78.662' y2='124.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='128.000' x2='78.662' y2='134.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='138.000' x2='78.662' y2='144.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='148.000' x2='78.662' y2='154.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='158.000' x2='78.662' y2='164.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='168.000' x2='78.662' y2='174.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='178.000' x2='78.662' y2='184.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='188.000' x2='78.662' y2='194.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='198.000' x2='78.662' y2='204.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='208.000' x2='78.662' y2='214.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='218.000' x2='78.662' y2='224.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='228.000' x2='78.662' y2='234.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='238.000' x2='78.662' y2='244.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='248.000' x2='78.662' y2='254.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='258.000' x2='78.662' y2='264.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='268.000' x2='78.662' y2='274.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='278.000' x2='78.662' y2='284.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='288.000' x2='78.662' y2='294.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='298.000' x2='78.662' y2='304.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='78.662' y1='308.000' x2='78.662' y2='310.000' stroke='#2463a6' stroke-width='1.300'/>
+<line x1='85.737' y1='78.000' x2='85.737' y2='84.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='88.000' x2='85.737' y2='94.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='98.000' x2='85.737' y2='104.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='108.000' x2='85.737' y2='114.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='118.000' x2='85.737' y2='124.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='128.000' x2='85.737' y2='134.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='138.000' x2='85.737' y2='144.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='148.000' x2='85.737' y2='154.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='158.000' x2='85.737' y2='164.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='168.000' x2='85.737' y2='174.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='178.000' x2='85.737' y2='184.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='188.000' x2='85.737' y2='194.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='198.000' x2='85.737' y2='204.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='208.000' x2='85.737' y2='214.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='218.000' x2='85.737' y2='224.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='228.000' x2='85.737' y2='234.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='238.000' x2='85.737' y2='244.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='248.000' x2='85.737' y2='254.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='258.000' x2='85.737' y2='264.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='268.000' x2='85.737' y2='274.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='278.000' x2='85.737' y2='284.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='288.000' x2='85.737' y2='294.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='298.000' x2='85.737' y2='304.000' stroke='#bd541b' stroke-width='1.300'/>
+<line x1='85.737' y1='308.000' x2='85.737' y2='310.000' stroke='#bd541b' stroke-width='1.300'/>
+</svg>

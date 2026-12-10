@@ -1,0 +1,10 @@
+Seed: 42
+{"episodes": 4001, "interactions": 78380, "outcomes": {"GOAL": 3801, "DEADLOCK": 0, "STEP_LIMIT": 200, "TRANSITION_BUDGET": 0}, "stop": "REWARD_AND_GREEDY_STABILITY", "training_seconds": 0.24193837493658066}
+Seed: 43
+{"episodes": 2901, "interactions": 62967, "outcomes": {"GOAL": 2704, "DEADLOCK": 0, "STEP_LIMIT": 197, "TRANSITION_BUDGET": 0}, "stop": "REWARD_AND_GREEDY_STABILITY", "training_seconds": 0.1920603751204908}
+Seed: 44
+{"episodes": 2401, "interactions": 56449, "outcomes": {"GOAL": 2195, "DEADLOCK": 0, "STEP_LIMIT": 206, "TRANSITION_BUDGET": 0}, "stop": "REWARD_AND_GREEDY_STABILITY", "training_seconds": 0.16923370817676187}
+Seed: 45
+{"episodes": 2301, "interactions": 53172, "outcomes": {"GOAL": 2115, "DEADLOCK": 0, "STEP_LIMIT": 186, "TRANSITION_BUDGET": 0}, "stop": "REWARD_AND_GREEDY_STABILITY", "training_seconds": 0.1618565423414111}
+Seed: 46
+{"episodes": 1901, "interactions": 48218, "outcomes": {"GOAL": 1712, "DEADLOCK": 0, "STEP_LIMIT": 189, "TRANSITION_BUDGET": 0}, "stop": "REWARD_AND_GREEDY_STABILITY", "training_seconds": 0.14496404118835926}

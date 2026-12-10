@@ -1,0 +1,3 @@
+"run","algorithm","method","gamma","unknown","mean_policy_or_return","mean_gap","max_gap","goal_rate","ci95_low","ci95_high","train_episodes","train_interactions","planning_updates","stop_reason"
+"QL #21","Q_LEARNING","Simulation","0.95","UNIFORM","25.32965385059654",,,"1.0","25.12944213316917","25.529865568023908","300000","31482273","0","LIMIT_OR_COMPLETION"
+"SARSA #25","SARSA","Simulation","0.95","UNIFORM","10.90005018008251",,,"0.5160333333333333","10.685567105473558","11.11453325469146","300000","70996001","0","LIMIT_OR_COMPLETION"

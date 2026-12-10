@@ -1,0 +1,12 @@
+Exhaustive discounted evaluation (ProB-enumerated initial pool)
+VI/PI residual certification: true
+Mean V*: 26.28420990949449
+Mean V(policy): 10.79498009766845
+Mean gap: 15.489229811826245
+Max gap: 118.3018657231555
+Gap error bound: 3.64991592505248E-8
+VI/PI sup difference: 3.4474396670702845E-9
+Policy coverage: 21600/21600
+Unknown: UNIFORM
+Negative gaps: 108
+Initial states: 9072

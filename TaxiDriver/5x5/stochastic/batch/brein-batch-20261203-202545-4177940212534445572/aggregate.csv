@@ -1,0 +1,2 @@
+algorithm,completed_seeds,mean_train_success,std_train_success,mean_eval_success,std_eval_success,mean_eval_success_length,mean_training_wall_ms,mean_real_transitions,std_real_transitions,mean_planning_updates,std_planning_updates,mean_evaluation_wall_ms,mean_total_updates,mean_training_setup_ms,mean_training_learner_ms,mean_eval_distinct_initial_states
+Q_LEARNING,5,0.952092066,0.020317746,1.000000000,0.000000000,12.049841270,245.117600000,85386.200000000,20699.191015593,0.000000000,0.000000000,29.322674800,85386.200000000,0.000000000,244.000000000,252.000000000

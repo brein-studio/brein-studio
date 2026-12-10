@@ -1,0 +1,20 @@
+BRein Studio — Export all
+Directory: /Users/idani/BRein/TaxiDriver/5x5/stochastic/expe/SARSA-15-evaluation-20261206-105733-761482271980268576
+Figures: 2 (PDF, SVG, PNG)
+
+Notes:
+Displayed evaluation only; comparative charts have their own Export all button.
+
+Files (including any partially written files):
+evaluation-details.txt
+figures/01-Discounted-return-distribution.pdf
+figures/01-Discounted-return-distribution.png
+figures/01-Discounted-return-distribution.svg
+figures/02-Successful-episode-length.pdf
+figures/02-Successful-episode-length.png
+figures/02-Successful-episode-length.svg
+policy-evaluation.json
+simulation-episodes.csv
+
+Errors:
+None

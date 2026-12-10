@@ -1,0 +1,55 @@
+{
+  "parameters": {
+    "episodes": 2301,
+    "interactions": null,
+    "seed": 42,
+    "alpha": 0.2,
+    "gamma": 0.95,
+    "epsilon": 0.1,
+    "initial_q": 0,
+    "horizon": 80,
+    "eval_horizon": 100,
+    "eval_episodes": 25000,
+    "initial_mode": "round_robin",
+    "output": "results_episodes"
+  },
+  "versions": {
+    "python": "3.9.6",
+    "gymnasium": "1.0.0",
+    "numpy": "1.23.5",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "processor": "arm"
+  },
+  "graph": {
+    "initial_states": 252,
+    "states": 612,
+    "decision_states": 600,
+    "actions": 1944,
+    "outcomes": 2280
+  },
+  "initialisation_seconds": 0.007693666000000016,
+  "training": {
+    "episodes": 2301,
+    "interactions": 54042,
+    "goals": 2100,
+    "visited_states": 612,
+    "decision_states": 600,
+    "training_seconds": 0.238859416,
+    "us_per_interaction": 4.4198848303171605
+  },
+  "evaluation": {
+    "episodes": 25000,
+    "distinct_initial_states": 252,
+    "goals": 25000,
+    "success_rate": 1.0,
+    "mean_return": 566.6801983549592,
+    "sd_return": 74.58701192038227,
+    "ci95": [
+      565.7556081761438,
+      567.6047885337746
+    ],
+    "mean_success_length": 11.93992,
+    "episodes_with_unknown": 0,
+    "evaluation_seconds": 1.4043715
+  }
+}
