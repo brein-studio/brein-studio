@@ -1,6 +1,6 @@
-# Energy Management — A BRein Studio case study
+# Energy Management
 
-Energy Management illustrates the use of [BRein Studio](https://brein-studio.github.io/) for specification-driven decision-making under uncertainty. The objective is to reduce the electricity cost of a household equipped with solar panels and a battery, while respecting the physical constraints of the storage system.
+Energy Management aims to reduce the electricity cost of a machine equipped with solar panels and a battery, while respecting the physical constraints of the storage system.
 
 Unlike a task with a terminal goal, energy management is a continuing optimization problem: the controller operates hour after hour, across successive days.
 
@@ -44,7 +44,7 @@ The initialization chooses a battery level and demand and solar levels for the f
 
 The formal model specifies admissible system behavior; its invariant preservation can be checked with ProB. The controller selects only enabled actions. Safety claims concern the constraints represented by this model, not an actual physical installation.
 
-## 3. Stochastic environment with SimB
+## 3. Stochastic environment
 
 The operation `manage_slot(delta, next_demand_level, next_solar_level)` distinguishes the controller's decision (`delta`) from the uncertain environmental outcome (the two next-slot levels).
 
