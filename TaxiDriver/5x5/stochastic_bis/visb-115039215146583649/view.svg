@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-describedby="board_desc" aria-labelledby="txt_title" height="530" role="img" viewBox="0 0 470 530" width="470">
+  <title>Taxi Driver 5×5</title>
+  <desc id="board_desc">Les quatre cases sombres marquées d’un baril jaune de déchets radioactifs signalent les endroits où un déplacement peut être bloqué au départ. Le taxi se décale sur ces cases pour laisser le baril visible. P indique le passager, D la destination et T le taxi.</desc>
+  <rect fill="#fff" height="530" width="470"/>
+  <g font-family="Arial, sans-serif">
+    <text fill="#222" font-size="22" font-weight="bold" id="txt_title" x="60" y="35">Taxi Driver 5×5</text>
+    <g id="board" transform="translate(60 60)">
+      <rect fill="#f7f7f7" height="350" width="350"/>
+      <path d="M70 0V350 M140 0V350 M210 0V350 M280 0V350 M0 70H350 M0 140H350 M0 210H350 M0 280H350" fill="none" stroke="#aaa"/>
+      <rect fill="none" height="350" stroke="#444" width="350"/>
+      <g stroke="#444" stroke-width="2">
+        <rect fill="#ffcccc" height="56" rx="8" width="56" x="7" y="7"/>
+        <rect fill="#ccffcc" height="56" rx="8" width="56" x="287" y="7"/>
+        <rect fill="#fff2b3" height="56" rx="8" width="56" x="7" y="287"/>
+        <rect fill="#cce0ff" height="56" rx="8" width="56" x="217" y="287"/>
+      </g>
+      <g aria-hidden="true">
+        <g transform="translate(140 0)">
+          <rect fill="#29353b" height="68" rx="5" width="68" x="1" y="1"/>
+          <ellipse cx="53" cy="59" fill="#172126" rx="14" ry="4"/>
+          <path d="M42 25H64V56Q64 60 53 60T42 56Z" fill="#f6ca44" stroke="#11191d" stroke-width="1.5"/>
+          <path d="M60 26H64V56Q64 58 60 59Z" fill="#b88420"/>
+          <ellipse cx="53" cy="25" fill="#ffe58f" rx="11" ry="4" stroke="#11191d" stroke-width="1.5"/>
+          <path d="M42 32Q53 36 64 32M42 53Q53 57 64 53" fill="none" stroke="#694913" stroke-width="1.5"/>
+          <g fill="#182025" transform="translate(53 43)">
+            <path d="M-1.4 -2.4L-3.5 -6A7 7 0 0 1 3.5 -6L1.4 -2.4A2.8 2.8 0 0 0 -1.4 -2.4ZM2.8 0H7A7 7 0 0 1 3.5 6L1.4 2.4A2.8 2.8 0 0 0 2.8 0ZM-1.4 2.4L-3.5 6A7 7 0 0 1 -7 0H-2.8A2.8 2.8 0 0 0 -1.4 2.4Z"/>
+            <circle r="1.5"/>
+          </g>
+        </g>
+        <g transform="translate(70 140)">
+          <rect fill="#29353b" height="68" rx="5" width="68" x="1" y="1"/>
+          <ellipse cx="53" cy="59" fill="#172126" rx="14" ry="4"/>
+          <path d="M42 25H64V56Q64 60 53 60T42 56Z" fill="#f6ca44" stroke="#11191d" stroke-width="1.5"/>
+          <path d="M60 26H64V56Q64 58 60 59Z" fill="#b88420"/>
+          <ellipse cx="53" cy="25" fill="#ffe58f" rx="11" ry="4" stroke="#11191d" stroke-width="1.5"/>
+          <path d="M42 32Q53 36 64 32M42 53Q53 57 64 53" fill="none" stroke="#694913" stroke-width="1.5"/>
+          <g fill="#182025" transform="translate(53 43)">
+            <path d="M-1.4 -2.4L-3.5 -6A7 7 0 0 1 3.5 -6L1.4 -2.4A2.8 2.8 0 0 0 -1.4 -2.4ZM2.8 0H7A7 7 0 0 1 3.5 6L1.4 2.4A2.8 2.8 0 0 0 2.8 0ZM-1.4 2.4L-3.5 6A7 7 0 0 1 -7 0H-2.8A2.8 2.8 0 0 0 -1.4 2.4Z"/>
+            <circle r="1.5"/>
+          </g>
+        </g>
+        <g transform="translate(140 140)">
+          <rect fill="#29353b" height="68" rx="5" width="68" x="1" y="1"/>
+          <ellipse cx="53" cy="59" fill="#172126" rx="14" ry="4"/>
+          <path d="M42 25H64V56Q64 60 53 60T42 56Z" fill="#f6ca44" stroke="#11191d" stroke-width="1.5"/>
+          <path d="M60 26H64V56Q64 58 60 59Z" fill="#b88420"/>
+          <ellipse cx="53" cy="25" fill="#ffe58f" rx="11" ry="4" stroke="#11191d" stroke-width="1.5"/>
+          <path d="M42 32Q53 36 64 32M42 53Q53 57 64 53" fill="none" stroke="#694913" stroke-width="1.5"/>
+          <g fill="#182025" transform="translate(53 43)">
+            <path d="M-1.4 -2.4L-3.5 -6A7 7 0 0 1 3.5 -6L1.4 -2.4A2.8 2.8 0 0 0 -1.4 -2.4ZM2.8 0H7A7 7 0 0 1 3.5 6L1.4 2.4A2.8 2.8 0 0 0 2.8 0ZM-1.4 2.4L-3.5 6A7 7 0 0 1 -7 0H-2.8A2.8 2.8 0 0 0 -1.4 2.4Z"/>
+            <circle r="1.5"/>
+          </g>
+        </g>
+        <g transform="translate(140 280)">
+          <rect fill="#29353b" height="68" rx="5" width="68" x="1" y="1"/>
+          <ellipse cx="53" cy="59" fill="#172126" rx="14" ry="4"/>
+          <path d="M42 25H64V56Q64 60 53 60T42 56Z" fill="#f6ca44" stroke="#11191d" stroke-width="1.5"/>
+          <path d="M60 26H64V56Q64 58 60 59Z" fill="#b88420"/>
+          <ellipse cx="53" cy="25" fill="#ffe58f" rx="11" ry="4" stroke="#11191d" stroke-width="1.5"/>
+          <path d="M42 32Q53 36 64 32M42 53Q53 57 64 53" fill="none" stroke="#694913" stroke-width="1.5"/>
+          <g fill="#182025" transform="translate(53 43)">
+            <path d="M-1.4 -2.4L-3.5 -6A7 7 0 0 1 3.5 -6L1.4 -2.4A2.8 2.8 0 0 0 -1.4 -2.4ZM2.8 0H7A7 7 0 0 1 3.5 6L1.4 2.4A2.8 2.8 0 0 0 2.8 0ZM-1.4 2.4L-3.5 6A7 7 0 0 1 -7 0H-2.8A2.8 2.8 0 0 0 -1.4 2.4Z"/>
+            <circle r="1.5"/>
+          </g>
+        </g>
+      </g>
+      <g fill="#595959" font-size="11">
+        <text x="8" y="16">0,4</text><text x="78" y="16">1,4</text><text fill="#fff" x="148" y="16">2,4</text><text x="218" y="16">3,4</text><text x="288" y="16">4,4</text>
+        <text x="8" y="86">0,3</text><text x="78" y="86">1,3</text><text x="148" y="86">2,3</text><text x="218" y="86">3,3</text><text x="288" y="86">4,3</text>
+        <text x="8" y="156">0,2</text><text fill="#fff" x="78" y="156">1,2</text><text fill="#fff" x="148" y="156">2,2</text><text x="218" y="156">3,2</text><text x="288" y="156">4,2</text>
+        <text x="8" y="226">0,1</text><text x="78" y="226">1,1</text><text x="148" y="226">2,1</text><text x="218" y="226">3,1</text><text x="288" y="226">4,1</text>
+        <text x="8" y="296">0,0</text><text x="78" y="296">1,0</text><text fill="#fff" x="148" y="296">2,0</text><text x="218" y="296">3,0</text><text x="288" y="296">4,0</text>
+      </g>
+      <g fill="#222" font-size="16" font-weight="bold" text-anchor="middle">
+        <text x="52" y="23">R</text><text x="332" y="23">G</text><text x="52" y="303">Y</text><text x="262" y="303">B</text>
+      </g>
+      <g font-size="11" font-weight="bold" id="passenger" text-anchor="middle">
+        <circle cx="21" cy="52" fill="#794398" r="10" stroke="#512e5f"/>
+        <text fill="#fff" x="21" y="56">P</text>
+      </g>
+      <g font-size="11" font-weight="bold" id="destination_marker" text-anchor="middle" transform="translate(280 0)">
+        <circle cx="49" cy="52" fill="#f1c40f" r="10" stroke="#7d6608"/>
+        <text fill="#222" x="49" y="56">D</text>
+      </g>
+      <g id="taxi_column" transform="translate(35 0)">
+        <g id="taxi" transform="translate(0 314)">
+          <g id="taxi_position" transform="translate(0 0)">
+            <rect fill="none" height="28" id="taxi_risk" rx="8" stroke="#ffe58f" stroke-width="2" visibility="hidden" width="38" x="-19" y="-12"/>
+            <rect fill="#23782c" height="19" rx="6" stroke="#145214" stroke-width="2" width="32" x="-16" y="-8"/>
+            <circle cx="-10" cy="11" fill="#222" r="3"/><circle cx="10" cy="11" fill="#222" r="3"/>
+            <text fill="#fff" font-size="12" font-weight="bold" id="taxi_label" text-anchor="middle" x="0" y="6">T</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <text fill="#333" font-size="14" id="txt_status" x="60" y="442">Course en cours</text>
+    <text fill="#333" font-size="14" x="282" y="442">Gain précédent</text>
+    <text fill="#222" font-size="14" font-weight="bold" id="reward_value" text-anchor="end" x="410" y="442">0</text>
+    <g id="txt_legend">
+      <g aria-hidden="true" transform="translate(41 443) scale(0.55)">
+        <rect fill="#29353b" height="51" rx="6" width="38" x="34" y="15"/>
+        <path d="M42 25H64V56Q64 60 53 60T42 56Z" fill="#f6ca44" stroke="#11191d" stroke-width="1.5"/>
+        <ellipse cx="53" cy="25" fill="#ffe58f" rx="11" ry="4" stroke="#11191d" stroke-width="1.5"/>
+        <g fill="#182025" transform="translate(53 43)">
+          <path d="M-1.4 -2.4L-3.5 -6A7 7 0 0 1 3.5 -6L1.4 -2.4A2.8 2.8 0 0 0 -1.4 -2.4ZM2.8 0H7A7 7 0 0 1 3.5 6L1.4 2.4A2.8 2.8 0 0 0 2.8 0ZM-1.4 2.4L-3.5 6A7 7 0 0 1 -7 0H-2.8A2.8 2.8 0 0 0 -1.4 2.4Z"/>
+          <circle r="1.5"/>
+        </g>
+      </g>
+      <text fill="#29353b" font-size="13" font-weight="bold" x="90" y="463">Déchets radioactifs</text>
+      <text fill="#444" font-size="12" x="90" y="479">Un déplacement depuis cette case peut être bloqué.</text>
+      <text fill="#444" font-size="12" x="60" y="507">R, G, Y, B = lieux · P = passager · D = destination · T = taxi</text>
+    </g>
+  </g>
+</svg>

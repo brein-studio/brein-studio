@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-describedby="description" aria-labelledby="title" height="394" role="img" viewBox="0 0 320 394" width="320">
+  <title id="title">Taquin à huit tuiles</title>
+  <desc id="description">Grille de trois lignes et trois colonnes. Chaque tuile garde sa couleur quand elle se déplace. La case sombre indique l’emplacement libre.</desc>
+  <rect fill="#F2F6F5" height="394" rx="21" width="320"/>
+  <g font-family="sans-serif">
+    <text fill="#142D33" font-size="23" font-weight="bold" x="20" y="36">Taquin à huit tuiles</text>
+    <rect fill="#24434B" height="280" rx="14" width="280" x="20" y="56"/>
+    <g fill="#17333B">
+      <rect height="82" rx="9" width="82" x="28" y="64"/><rect height="82" rx="9" width="82" x="119" y="64"/><rect height="82" rx="9" width="82" x="210" y="64"/>
+      <rect height="82" rx="9" width="82" x="28" y="155"/><rect height="82" rx="9" width="82" x="119" y="155"/><rect height="82" rx="9" width="82" x="210" y="155"/>
+      <rect height="82" rx="9" width="82" x="28" y="246"/><rect height="82" rx="9" width="82" x="119" y="246"/><rect height="82" rx="9" width="82" x="210" y="246"/>
+    </g>
+    <g fill="#142D33" font-size="34" font-weight="bold">
+      <g><rect fill="#A9DDD0" height="82" id="tile1" rx="9" width="82" x="28" y="64"/><text id="number1" text-anchor="middle" x="69" y="117">1</text></g>
+      <g><rect fill="#F5CD80" height="82" id="tile2" rx="9" width="82" x="119" y="64"/><text id="number2" text-anchor="middle" x="160" y="117">2</text></g>
+      <g><rect fill="#AECEF5" height="82" id="tile3" rx="9" width="82" x="210" y="64"/><text id="number3" text-anchor="middle" x="251" y="117">3</text></g>
+      <g><rect fill="#F3AFA3" height="82" id="tile4" rx="9" width="82" x="28" y="155"/><text id="number4" text-anchor="middle" x="69" y="208">4</text></g>
+      <g><rect fill="#CFBCEF" height="82" id="tile5" rx="9" width="82" x="119" y="246"/><text id="number5" text-anchor="middle" x="160" y="299">5</text></g>
+      <g><rect fill="#C5DE89" height="82" id="tile6" rx="9" width="82" x="210" y="155"/><text id="number6" text-anchor="middle" x="251" y="208">6</text></g>
+      <g><rect fill="#EDB5D4" height="82" id="tile7" rx="9" width="82" x="28" y="246"/><text id="number7" text-anchor="middle" x="69" y="299">7</text></g>
+      <g><rect fill="#F2AB72" height="82" id="tile8" rx="9" width="82" x="210" y="246"/><text id="number8" text-anchor="middle" x="251" y="299">8</text></g>
+    </g>
+    <text fill="#24434B" font-size="15" x="20" y="369">Tuiles bien placées</text>
+    <text fill="#142D33" font-size="19" font-weight="bold" id="score" text-anchor="end" x="270" y="369">6</text>
+    <text fill="#24434B" font-size="15" text-anchor="end" x="300" y="369">/ 8</text>
+  </g>
+</svg>

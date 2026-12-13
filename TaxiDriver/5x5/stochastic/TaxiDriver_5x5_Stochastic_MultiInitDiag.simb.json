@@ -1,0 +1,92 @@
+{
+  "schema" : "brein-simb-bridge/v1",
+  "actions" : [ {
+    "name" : "south",
+    "outcomes" : [ {
+      "operation" : "south",
+      "predicateContains" : "blocked=FALSE",
+      "weight" : 0.2
+    }, {
+      "operation" : "south",
+      "predicateContains" : "blocked=TRUE",
+      "weight" : 0.8
+    } ]
+  }, {
+    "name" : "north",
+    "outcomes" : [ {
+      "operation" : "north",
+      "predicateContains" : "blocked=FALSE",
+      "weight" : 0.2
+    }, {
+      "operation" : "north",
+      "predicateContains" : "blocked=TRUE",
+      "weight" : 0.8
+    } ]
+  }, {
+    "name" : "east",
+    "outcomes" : [ {
+      "operation" : "east",
+      "predicateContains" : "blocked=FALSE",
+      "weight" : 0.2
+    }, {
+      "operation" : "east",
+      "predicateContains" : "blocked=TRUE",
+      "weight" : 0.8
+    } ]
+  }, {
+    "name" : "west",
+    "outcomes" : [ {
+      "operation" : "west",
+      "predicateContains" : "blocked=FALSE",
+      "weight" : 0.2
+    }, {
+      "operation" : "west",
+      "predicateContains" : "blocked=TRUE",
+      "weight" : 0.8
+    } ]
+  }, {
+    "name" : "diagonal_northeast",
+    "outcomes" : [ {
+      "operation" : "diagonal",
+      "predicateContains" : "dx=1&dy=1&blocked=FALSE",
+      "weight" : 0.2
+    }, {
+      "operation" : "diagonal",
+      "predicateContains" : "dx=1&dy=1&blocked=TRUE",
+      "weight" : 0.8
+    } ]
+  }, {
+    "name" : "diagonal_northwest",
+    "outcomes" : [ {
+      "operation" : "diagonal",
+      "predicateContains" : "dx=-1&dy=1&blocked=FALSE",
+      "weight" : 0.2
+    }, {
+      "operation" : "diagonal",
+      "predicateContains" : "dx=-1&dy=1&blocked=TRUE",
+      "weight" : 0.8
+    } ]
+  }, {
+    "name" : "diagonal_southeast",
+    "outcomes" : [ {
+      "operation" : "diagonal",
+      "predicateContains" : "dx=1&dy=-1&blocked=FALSE",
+      "weight" : 0.2
+    }, {
+      "operation" : "diagonal",
+      "predicateContains" : "dx=1&dy=-1&blocked=TRUE",
+      "weight" : 0.8
+    } ]
+  }, {
+    "name" : "diagonal_southwest",
+    "outcomes" : [ {
+      "operation" : "diagonal",
+      "predicateContains" : "dx=-1&dy=-1&blocked=FALSE",
+      "weight" : 0.2
+    }, {
+      "operation" : "diagonal",
+      "predicateContains" : "dx=-1&dy=-1&blocked=TRUE",
+      "weight" : 0.8
+    } ]
+  } ]
+}

@@ -1,0 +1,40 @@
+{
+  "svg" : "view.svg",
+  "items" : [ {
+    "id" : "taxi_column",
+    "attr" : "transform",
+    "value" : "{0 |-> \"translate(35 0)\", 1 |-> \"translate(105 0)\", 2 |-> \"translate(175 0)\", 3 |-> \"translate(245 0)\", 4 |-> \"translate(315 0)\"}(taxiX)"
+  }, {
+    "id" : "taxi",
+    "attr" : "transform",
+    "value" : "{0 |-> \"translate(0 314)\", 1 |-> \"translate(0 244)\", 2 |-> \"translate(0 174)\", 3 |-> \"translate(0 104)\", 4 |-> \"translate(0 34)\"}(taxiY)"
+  }, {
+    "id" : "taxi_label",
+    "attr" : "text",
+    "value" : "{0 |-> \"T\", 1 |-> \"T+P\"}(passengerInTaxi)"
+  }, {
+    "id" : "taxi_risk",
+    "attr" : "visibility",
+    "value" : "{TRUE |-> \"visible\", FALSE |-> \"hidden\"}(bool((taxiX |-> taxiY) : Danger))"
+  }, {
+    "id" : "passenger",
+    "attr" : "transform",
+    "value" : "{1 |-> \"translate(0 0)\", 2 |-> \"translate(280 0)\", 3 |-> \"translate(0 280)\", 4 |-> \"translate(210 280)\"}(passengerLoc)"
+  }, {
+    "id" : "passenger",
+    "attr" : "visibility",
+    "value" : "{TRUE |-> \"visible\", FALSE |-> \"hidden\"}(bool(passengerInTaxi = 0 & delivered = 0))"
+  }, {
+    "id" : "destination_marker",
+    "attr" : "transform",
+    "value" : "{1 |-> \"translate(0 0)\", 2 |-> \"translate(280 0)\", 3 |-> \"translate(0 280)\", 4 |-> \"translate(210 280)\"}(destination)"
+  }, {
+    "id" : "txt_status",
+    "attr" : "text",
+    "value" : "{0 |-> \"Course en cours\", 1 |-> \"Passager déposé\"}(delivered)"
+  }, {
+    "id" : "reward_value",
+    "attr" : "text",
+    "value" : "lastReward"
+  } ]
+}

@@ -1,0 +1,40 @@
+{
+  "svg" : "view.svg",
+  "items" : [ {
+    "id" : "taxi",
+    "attr" : "x",
+    "value" : "70 * taxiX"
+  }, {
+    "id" : "taxi",
+    "attr" : "y",
+    "value" : "70 * (maxY - taxiY)"
+  }, {
+    "id" : "taxi-label",
+    "attr" : "textContent",
+    "value" : "({0 |-> \"T\", 1 |-> \"T+P\"})(passengerInTaxi)"
+  }, {
+    "id" : "passenger",
+    "attr" : "x",
+    "value" : "70 * locX(passengerLoc)"
+  }, {
+    "id" : "passenger",
+    "attr" : "y",
+    "value" : "70 * (maxY - locY(passengerLoc))"
+  }, {
+    "id" : "passenger",
+    "attr" : "visibility",
+    "value" : "({TRUE |-> \"visible\", FALSE |-> \"hidden\"})(bool(passengerInTaxi = 0 & delivered = 0))"
+  }, {
+    "id" : "destination",
+    "attr" : "x",
+    "value" : "70 * locX(destination)"
+  }, {
+    "id" : "destination",
+    "attr" : "y",
+    "value" : "70 * (maxY - locY(destination))"
+  }, {
+    "id" : "status",
+    "attr" : "textContent",
+    "value" : "({0 |-> \"Livraison en cours\", 1 |-> \"Livraison terminée\"})(delivered)"
+  } ]
+}

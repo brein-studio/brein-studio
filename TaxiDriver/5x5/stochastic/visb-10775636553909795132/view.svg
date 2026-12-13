@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-describedby="description" aria-labelledby="title" height="530" role="img" viewBox="0 0 470 530" width="470">
+  <title id="title">Taxi Driver 5×5 — Stochastic — MultiInit</title>
+  <desc id="description">Grille de cinq cases sur cinq, avec le nord en haut. Les quatre cases dangereuses sont signalées par des barils jaunes portant le symbole de la radioactivité. Les marqueurs indiquent le taxi, le passager et la destination.</desc>
+  <rect fill="white" height="530" width="470"/>
+  <g font-family="Arial, sans-serif">
+    <text fill="#222" font-size="19" font-weight="bold" x="60" y="35">Taxi Driver 5×5 — Stochastic — MultiInit</text>
+    <g transform="translate(60 60)">
+      <rect fill="#f7f7f7" height="350" width="350"/>
+      <g fill="none" stroke="#999">
+        <rect height="350" width="350"/>
+        <path d="M70 0V350 M140 0V350 M210 0V350 M280 0V350 M0 70H350 M0 140H350 M0 210H350 M0 280H350"/>
+      </g>
+      <g stroke="#444" stroke-width="1.5">
+        <rect fill="#ffcccc" height="60" rx="8" width="60" x="5" y="5"/>
+        <rect fill="#ccffcc" height="60" rx="8" width="60" x="285" y="5"/>
+        <rect fill="#fff2b3" height="60" rx="8" width="60" x="5" y="285"/>
+        <rect fill="#cce0ff" height="60" rx="8" width="60" x="215" y="285"/>
+      </g>
+      <g fill="#595959" font-size="10">
+        <text x="9" y="17">0,4</text><text x="79" y="17">1,4</text><text x="149" y="17">2,4</text><text x="219" y="17">3,4</text><text x="289" y="17">4,4</text>
+        <text x="9" y="87">0,3</text><text x="79" y="87">1,3</text><text x="149" y="87">2,3</text><text x="219" y="87">3,3</text><text x="289" y="87">4,3</text>
+        <text x="9" y="157">0,2</text><text x="79" y="157">1,2</text><text x="149" y="157">2,2</text><text x="219" y="157">3,2</text><text x="289" y="157">4,2</text>
+        <text x="9" y="227">0,1</text><text x="79" y="227">1,1</text><text x="149" y="227">2,1</text><text x="219" y="227">3,1</text><text x="289" y="227">4,1</text>
+        <text x="9" y="297">0,0</text><text x="79" y="297">1,0</text><text x="149" y="297">2,0</text><text x="219" y="297">3,0</text><text x="289" y="297">4,0</text>
+      </g>
+      <g fill="#222" font-size="16" font-weight="bold" text-anchor="middle">
+        <text x="54" y="19">R</text><text x="334" y="19">G</text><text x="54" y="299">Y</text><text x="264" y="299">B</text>
+      </g>
+      <g aria-label="Danger en 2,4" transform="translate(145 24)">
+        <path d="M1 4H21V30C21 34 1 34 1 30Z" fill="#f6ca38" stroke="#30240c" stroke-width="1.4"/>
+        <ellipse cx="11" cy="4" fill="#ffe585" rx="10" ry="3.5" stroke="#30240c" stroke-width="1.4"/>
+        <path d="M1 10Q11 14 21 10 M1 26Q11 30 21 26" fill="none" stroke="#30240c"/>
+        <g fill="#30240c" transform="translate(11 19)"><circle r="1.3"/><path d="M0 -2.4L-3.1 -5.4A6.2 6.2 0 0 1 3.1 -5.4Z M0 -2.4L-3.1 -5.4A6.2 6.2 0 0 1 3.1 -5.4Z"/><path d="M0 -2.4L-3.1 -5.4A6.2 6.2 0 0 1 3.1 -5.4Z" transform="rotate(120)"/><path d="M0 -2.4L-3.1 -5.4A6.2 6.2 0 0 1 3.1 -5.4Z" transform="rotate(240)"/></g>
+      </g>
+      <g aria-label="Danger en 1,2" transform="translate(75 164)">
+        <path d="M1 4H21V30C21 34 1 34 1 30Z" fill="#f6ca38" stroke="#30240c" stroke-width="1.4"/>
+        <ellipse cx="11" cy="4" fill="#ffe585" rx="10" ry="3.5" stroke="#30240c" stroke-width="1.4"/>
+        <path d="M1 10Q11 14 21 10 M1 26Q11 30 21 26" fill="none" stroke="#30240c"/>
+        <g fill="#30240c" transform="translate(11 19)"><circle r="1.3"/><path d="M0 -2.4L-3.1 -5.4A6.2 6.2 0 0 1 3.1 -5.4Z"/><path d="M0 -2.4L-3.1 -5.4A6.2 6.2 0 0 1 3.1 -5.4Z" transform="rotate(120)"/><path d="M0 -2.4L-3.1 -5.4A6.2 6.2 0 0 1 3.1 -5.4Z" transform="rotate(240)"/></g>
+      </g>
+      <g aria-label="Danger en 2,2" transform="translate(145 164)">
+        <path d="M1 4H21V30C21 34 1 34 1 30Z" fill="#f6ca38" stroke="#30240c" stroke-width="1.4"/>
+        <ellipse cx="11" cy="4" fill="#ffe585" rx="10" ry="3.5" stroke="#30240c" stroke-width="1.4"/>
+        <path d="M1 10Q11 14 21 10 M1 26Q11 30 21 26" fill="none" stroke="#30240c"/>
+        <g fill="#30240c" transform="translate(11 19)"><circle r="1.3"/><path d="M0 -2.4L-3.1 -5.4A6.2 6.2 0 0 1 3.1 -5.4Z"/><path d="M0 -2.4L-3.1 -5.4A6.2 6.2 0 0 1 3.1 -5.4Z" transform="rotate(120)"/><path d="M0 -2.4L-3.1 -5.4A6.2 6.2 0 0 1 3.1 -5.4Z" transform="rotate(240)"/></g>
+      </g>
+      <g aria-label="Danger en 2,0" transform="translate(145 304)">
+        <path d="M1 4H21V30C21 34 1 34 1 30Z" fill="#f6ca38" stroke="#30240c" stroke-width="1.4"/>
+        <ellipse cx="11" cy="4" fill="#ffe585" rx="10" ry="3.5" stroke="#30240c" stroke-width="1.4"/>
+        <path d="M1 10Q11 14 21 10 M1 26Q11 30 21 26" fill="none" stroke="#30240c"/>
+        <g fill="#30240c" transform="translate(11 19)"><circle r="1.3"/><path d="M0 -2.4L-3.1 -5.4A6.2 6.2 0 0 1 3.1 -5.4Z"/><path d="M0 -2.4L-3.1 -5.4A6.2 6.2 0 0 1 3.1 -5.4Z" transform="rotate(120)"/><path d="M0 -2.4L-3.1 -5.4A6.2 6.2 0 0 1 3.1 -5.4Z" transform="rotate(240)"/></g>
+      </g>
+      <svg aria-label="Passager en attente" height="70" id="passenger" visibility="hidden" width="70" x="0" y="0">
+        <circle cx="21" cy="53" fill="#8e44ad" r="10" stroke="#512e5f"/>
+        <text fill="white" font-size="11" font-weight="bold" text-anchor="middle" x="21" y="57">P</text>
+      </svg>
+      <svg aria-label="Destination" height="70" id="destination" width="70" x="280" y="0">
+        <circle cx="49" cy="53" fill="#f1c40f" r="10" stroke="#7d6608"/>
+        <text fill="#222" font-size="11" font-weight="bold" text-anchor="middle" x="49" y="57">D</text>
+      </svg>
+      <svg aria-label="Taxi" height="70" id="taxi" width="70" x="0" y="280">
+        <circle cx="38" cy="38" fill="#222" r="4"/><circle cx="56" cy="38" fill="#222" r="4"/>
+        <rect fill="#288329" height="17" rx="5" stroke="#145214" stroke-width="1.5" width="34" x="30" y="21"/>
+        <text fill="white" font-size="11" font-weight="bold" id="taxi-label" text-anchor="middle" x="47" y="33">T</text>
+      </svg>
+    </g>
+    <text fill="#333" font-size="14" id="status" x="60" y="445">Livraison en cours</text>
+    <text fill="#555" font-size="12" x="60" y="465">Résultat du déplacement dans l’historique.</text>
+    <text fill="#555" font-size="12" x="60" y="488">R, G, Y, B = lieux · P = passager · D = destination · T = taxi</text>
+    <text fill="#555" font-size="12" x="60" y="507">Baril radioactif = danger · T+P = passager à bord</text>
+  </g>
+</svg>

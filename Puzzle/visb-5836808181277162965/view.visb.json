@@ -1,0 +1,136 @@
+{
+  "svg" : "view.svg",
+  "items" : [ {
+    "id" : "tile1",
+    "attr" : "x",
+    "value" : "28 + 91 * (((board~)(1) - 1) mod 3)"
+  }, {
+    "id" : "tile1",
+    "attr" : "y",
+    "value" : "64 + 91 * (((board~)(1) - 1) / 3)"
+  }, {
+    "id" : "number1",
+    "attr" : "x",
+    "value" : "69 + 91 * (((board~)(1) - 1) mod 3)"
+  }, {
+    "id" : "number1",
+    "attr" : "y",
+    "value" : "117 + 91 * (((board~)(1) - 1) / 3)"
+  }, {
+    "id" : "tile2",
+    "attr" : "x",
+    "value" : "28 + 91 * (((board~)(2) - 1) mod 3)"
+  }, {
+    "id" : "tile2",
+    "attr" : "y",
+    "value" : "64 + 91 * (((board~)(2) - 1) / 3)"
+  }, {
+    "id" : "number2",
+    "attr" : "x",
+    "value" : "69 + 91 * (((board~)(2) - 1) mod 3)"
+  }, {
+    "id" : "number2",
+    "attr" : "y",
+    "value" : "117 + 91 * (((board~)(2) - 1) / 3)"
+  }, {
+    "id" : "tile3",
+    "attr" : "x",
+    "value" : "28 + 91 * (((board~)(3) - 1) mod 3)"
+  }, {
+    "id" : "tile3",
+    "attr" : "y",
+    "value" : "64 + 91 * (((board~)(3) - 1) / 3)"
+  }, {
+    "id" : "number3",
+    "attr" : "x",
+    "value" : "69 + 91 * (((board~)(3) - 1) mod 3)"
+  }, {
+    "id" : "number3",
+    "attr" : "y",
+    "value" : "117 + 91 * (((board~)(3) - 1) / 3)"
+  }, {
+    "id" : "tile4",
+    "attr" : "x",
+    "value" : "28 + 91 * (((board~)(4) - 1) mod 3)"
+  }, {
+    "id" : "tile4",
+    "attr" : "y",
+    "value" : "64 + 91 * (((board~)(4) - 1) / 3)"
+  }, {
+    "id" : "number4",
+    "attr" : "x",
+    "value" : "69 + 91 * (((board~)(4) - 1) mod 3)"
+  }, {
+    "id" : "number4",
+    "attr" : "y",
+    "value" : "117 + 91 * (((board~)(4) - 1) / 3)"
+  }, {
+    "id" : "tile5",
+    "attr" : "x",
+    "value" : "28 + 91 * (((board~)(5) - 1) mod 3)"
+  }, {
+    "id" : "tile5",
+    "attr" : "y",
+    "value" : "64 + 91 * (((board~)(5) - 1) / 3)"
+  }, {
+    "id" : "number5",
+    "attr" : "x",
+    "value" : "69 + 91 * (((board~)(5) - 1) mod 3)"
+  }, {
+    "id" : "number5",
+    "attr" : "y",
+    "value" : "117 + 91 * (((board~)(5) - 1) / 3)"
+  }, {
+    "id" : "tile6",
+    "attr" : "x",
+    "value" : "28 + 91 * (((board~)(6) - 1) mod 3)"
+  }, {
+    "id" : "tile6",
+    "attr" : "y",
+    "value" : "64 + 91 * (((board~)(6) - 1) / 3)"
+  }, {
+    "id" : "number6",
+    "attr" : "x",
+    "value" : "69 + 91 * (((board~)(6) - 1) mod 3)"
+  }, {
+    "id" : "number6",
+    "attr" : "y",
+    "value" : "117 + 91 * (((board~)(6) - 1) / 3)"
+  }, {
+    "id" : "tile7",
+    "attr" : "x",
+    "value" : "28 + 91 * (((board~)(7) - 1) mod 3)"
+  }, {
+    "id" : "tile7",
+    "attr" : "y",
+    "value" : "64 + 91 * (((board~)(7) - 1) / 3)"
+  }, {
+    "id" : "number7",
+    "attr" : "x",
+    "value" : "69 + 91 * (((board~)(7) - 1) mod 3)"
+  }, {
+    "id" : "number7",
+    "attr" : "y",
+    "value" : "117 + 91 * (((board~)(7) - 1) / 3)"
+  }, {
+    "id" : "tile8",
+    "attr" : "x",
+    "value" : "28 + 91 * (((board~)(8) - 1) mod 3)"
+  }, {
+    "id" : "tile8",
+    "attr" : "y",
+    "value" : "64 + 91 * (((board~)(8) - 1) / 3)"
+  }, {
+    "id" : "number8",
+    "attr" : "x",
+    "value" : "69 + 91 * (((board~)(8) - 1) mod 3)"
+  }, {
+    "id" : "number8",
+    "attr" : "y",
+    "value" : "117 + 91 * (((board~)(8) - 1) / 3)"
+  }, {
+    "id" : "score",
+    "attr" : "text",
+    "value" : "card({p | p : 1..8 & board(p) = p})"
+  } ]
+}

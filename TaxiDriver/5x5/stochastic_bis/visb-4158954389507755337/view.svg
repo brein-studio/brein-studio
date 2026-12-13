@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-describedby="board_desc" aria-labelledby="txt_title" height="530" role="img" viewBox="0 0 470 530" width="470">
+  <title>Taxi Driver 5×5</title>
+  <desc id="board_desc">Les quatre cases orange bordées de rouge signalent les zones où un déplacement peut être bloqué au départ. T désigne le taxi, P le passager et D la destination.</desc>
+  <rect fill="white" height="530" width="470"/>
+  <g font-family="Arial, sans-serif">
+    <text fill="#222" font-size="20" font-weight="bold" id="txt_title" x="60" y="35">Taxi Driver 5×5 — Stochastic — MultiInit</text>
+    <g id="scene">
+      <g id="board" transform="translate(60 60)">
+        <rect fill="#f7f7f7" height="350" width="350"/>
+        <path d="M70 0V350 M140 0V350 M210 0V350 M280 0V350 M0 70H350 M0 140H350 M0 210H350 M0 280H350" fill="none" stroke="#999"/>
+        <rect fill="none" height="350" stroke="#444" width="350"/>
+        <rect fill="#ffcccc" height="56" rx="8" stroke="#444" stroke-width="2" width="56" x="7" y="7"/>
+        <rect fill="#ccffcc" height="56" rx="8" stroke="#444" stroke-width="2" width="56" x="287" y="7"/>
+        <rect fill="#fff2b3" height="56" rx="8" stroke="#444" stroke-width="2" width="56" x="7" y="287"/>
+        <rect fill="#cce0ff" height="56" rx="8" stroke="#444" stroke-width="2" width="56" x="217" y="287"/>
+        <g fill="#ffedd7" stroke="#a63824" stroke-width="2">
+          <rect height="66" rx="5" width="66" x="142" y="2"/>
+          <rect height="66" rx="5" width="66" x="72" y="142"/>
+          <rect height="66" rx="5" width="66" x="142" y="142"/>
+          <rect height="66" rx="5" width="66" x="142" y="282"/>
+        </g>
+        <path d="M144 21H206 M74 161H136 M144 161H206 M144 301H206" fill="none" stroke="#d78a67"/>
+        <g fill="#a63824">
+          <path d="M191 18L198 6L205 18Z M121 158L128 146L135 158Z M191 158L198 146L205 158Z M191 298L198 286L205 298Z"/>
+          <path d="M147 56H203V64H147Z M77 196H133V204H77Z M147 196H203V204H147Z M147 336H203V344H147Z"/>
+        </g>
+        <path d="M151 64L159 56 M166 64L174 56 M181 64L189 56 M196 64L203 57 M81 204L89 196 M96 204L104 196 M111 204L119 196 M126 204L133 197 M151 204L159 196 M166 204L174 196 M181 204L189 196 M196 204L203 197 M151 344L159 336 M166 344L174 336 M181 344L189 336 M196 344L203 337" fill="none" stroke="#ffd5a1" stroke-width="3"/>
+        <g fill="white" font-size="9" font-weight="bold" text-anchor="middle">
+          <text x="198" y="17">!</text><text x="128" y="157">!</text><text x="198" y="157">!</text><text x="198" y="297">!</text>
+        </g>
+        <g fill="#595959" font-size="11">
+          <text x="8" y="16">0,4</text><text x="78" y="16">1,4</text><text x="148" y="16">2,4</text><text x="218" y="16">3,4</text><text x="288" y="16">4,4</text>
+          <text x="8" y="86">0,3</text><text x="78" y="86">1,3</text><text x="148" y="86">2,3</text><text x="218" y="86">3,3</text><text x="288" y="86">4,3</text>
+          <text x="8" y="156">0,2</text><text x="78" y="156">1,2</text><text x="148" y="156">2,2</text><text x="218" y="156">3,2</text><text x="288" y="156">4,2</text>
+          <text x="8" y="226">0,1</text><text x="78" y="226">1,1</text><text x="148" y="226">2,1</text><text x="218" y="226">3,1</text><text x="288" y="226">4,1</text>
+          <text x="8" y="296">0,0</text><text x="78" y="296">1,0</text><text x="148" y="296">2,0</text><text x="218" y="296">3,0</text><text x="288" y="296">4,0</text>
+        </g>
+        <g fill="#222" font-size="16" font-weight="bold" text-anchor="middle">
+          <text x="52" y="23">R</text><text x="332" y="23">G</text><text x="52" y="303">Y</text><text x="262" y="303">B</text>
+        </g>
+        <g font-size="11" font-weight="bold" id="passenger" text-anchor="middle" transform="translate(0 0)">
+          <circle cx="21" cy="52" fill="#794398" r="10" stroke="#512e5f"/>
+          <text fill="white" x="21" y="56">P</text>
+        </g>
+        <g font-size="11" font-weight="bold" id="destination_marker" text-anchor="middle" transform="translate(280 0)">
+          <circle cx="49" cy="52" fill="#f1c40f" r="10" stroke="#7d6608"/>
+          <text fill="#222" x="49" y="56">D</text>
+        </g>
+        <g id="taxi_column" transform="translate(35 0)">
+          <g id="taxi" transform="translate(0 314)">
+            <rect fill="none" height="27" id="taxi_risk" rx="9" stroke="#a63824" stroke-width="2" visibility="hidden" width="48" x="-24" y="-12"/>
+            <rect fill="#23782c" height="19" rx="6" stroke="#145214" stroke-width="2" width="40" x="-20" y="-8"/>
+            <circle cx="-12" cy="12" fill="#222" r="3"/><circle cx="12" cy="12" fill="#222" r="3"/>
+            <text fill="white" font-size="12" font-weight="bold" id="taxi_label" text-anchor="middle" x="0" y="6">T</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <text fill="#333" font-size="14" id="txt_status" x="60" y="442">Course en cours</text>
+    <text fill="#333" font-size="14" x="282" y="442">Gain précédent</text>
+    <text fill="#222" font-size="14" font-weight="bold" id="reward_value" text-anchor="end" x="410" y="442">0</text>
+    <g fill="#444" font-size="12" id="txt_legend">
+      <rect fill="#ffedd7" height="17" rx="3" stroke="#a63824" width="17" x="60" y="457"/>
+      <text fill="#a63824" font-weight="bold" text-anchor="middle" x="68.5" y="470">!</text>
+      <text x="85" y="470">Danger · départ potentiellement bloqué</text>
+      <text x="60" y="494">R, G, Y, B = lieux · P = passager · D = destination · T = taxi</text>
+    </g>
+  </g>
+</svg>

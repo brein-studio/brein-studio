@@ -52,10 +52,10 @@ PRE
     delivered = 0 & taxiY > 0 & blocked : BOOL
     & (blocked = TRUE => (taxiX |-> taxiY) : Danger)
 THEN
-    IF 
+    IF
         blocked = TRUE THEN reward := -10
-    ELSE 
-        taxiY := taxiY - 1 || reward := -1 
+    ELSE
+        taxiY := taxiY - 1 || reward := -1
     END
 END;
 

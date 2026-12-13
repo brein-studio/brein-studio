@@ -1,0 +1,1 @@
+{"rewards":[{"name":"max_reward","expr":"reward + 8 * card({p | p : {9} & reward = 8})","description":""}]}
