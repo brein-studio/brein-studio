@@ -129,7 +129,5 @@ The case study can also be used to explore BRein Studio's C and Python export fa
 | `EnergyManagement.simb.json` | SimB stochastic action and outcome profile. |
 | `visb/view.visb.json` | Bindings between B expressions and SVG elements. |
 | `visb/view.svg` | Interactive graphical representation of the current energy state. |
-| `energy_daily_profiles.svg` | Vector figure of the nominal daily profiles. |
-| `energy_daily_profiles.png` | High-resolution raster version of the same figure. |
 
 The model is deliberately small and idealized. Its purpose is to demonstrate the integrated workflow from a formal specification to stochastic decision-making and policy execution, rather than to provide a calibrated model of a real energy installation.
