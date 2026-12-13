@@ -1,0 +1,75 @@
+{
+  "svg": "view.svg",
+  "items": [
+    {
+      "id": "active-slot",
+      "attr": "x",
+      "value": "48 + 166 * (time_slot - 1)"
+    },
+    {
+      "id": "demand",
+      "attr": "text",
+      "value": "demand"
+    },
+    {
+      "id": "solar",
+      "attr": "text",
+      "value": "solar"
+    },
+    {
+      "id": "tariff",
+      "attr": "text",
+      "value": "TARIFF(time_slot)"
+    },
+    {
+      "id": "battery-level",
+      "attr": "text",
+      "value": "battery_level"
+    },
+    {
+      "id": "battery-gauge",
+      "attr": "width",
+      "value": "(360 / BATTERY_CAPACITY) * battery_level"
+    },
+    {
+      "id": "reward",
+      "attr": "text",
+      "value": "reward"
+    },
+    {
+      "id": "profile-slot",
+      "attr": "x",
+      "value": "88 + 42 * (time_slot - 1)"
+    },
+    {
+      "id": "profile-demand",
+      "attr": "cx",
+      "value": "109 + 42 * (time_slot - 1)"
+    },
+    {
+      "id": "profile-demand",
+      "attr": "cy",
+      "value": "670 - 22 * demand"
+    },
+    {
+      "id": "profile-solar",
+      "attr": "cx",
+      "value": "109 + 42 * (time_slot - 1)"
+    },
+    {
+      "id": "profile-solar",
+      "attr": "cy",
+      "value": "670 - 22 * solar"
+    },
+    {
+      "id": "profile-tariff",
+      "attr": "cx",
+      "value": "109 + 42 * (time_slot - 1)"
+    },
+    {
+      "id": "profile-tariff",
+      "attr": "cy",
+      "value": "780 - 16 * TARIFF(time_slot)"
+    }
+  ]
+}

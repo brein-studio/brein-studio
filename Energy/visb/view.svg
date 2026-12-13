@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-describedby="description" aria-labelledby="title" role="img" viewBox="0 0 1160 874">
+<title id="title">Energy management and daily profiles</title>
+<desc id="description">The cards display observed demand and solar production, the current tariff, battery level and reward for the last completed time slot. The initial reward is zero. The daily profiles show the 24 hourly values of the model. The vertical band tracks the current slot, and markers overlay observations on the nominal profiles.</desc>
+<rect fill="#f1f5f9" height="874" width="1160"/>
+<g fill="#0f172a" font-family="sans-serif">
+<text font-size="28" font-weight="bold" x="32" y="46">Energy management</text>
+<rect fill="#ffffff" height="91" rx="13" stroke="#cbd5e1" width="1096" x="32" y="64"/>
+<text font-size="15" font-weight="bold" x="48" y="88">Current time slot</text>
+<text fill="#475569" font-size="13" text-anchor="end" x="1112" y="88">Slot 1 starts at midnight</text>
+<svg height="53" viewBox="0 0 4072 200" width="1072" x="44" y="94">
+<rect fill="#e2e8f0" height="160" rx="27" width="3972" x="48" y="20"/>
+<rect fill="#99f6e4" height="152" id="active-slot" rx="23" stroke="#0f766e" stroke-width="6" width="154" x="48" y="24"/>
+<g font-size="66" font-weight="bold" text-anchor="middle"><text x="125" y="124">1</text><text x="291" y="124">2</text><text x="457" y="124">3</text><text x="623" y="124">4</text><text x="789" y="124">5</text><text x="955" y="124">6</text><text x="1121" y="124">7</text><text x="1287" y="124">8</text><text x="1453" y="124">9</text><text x="1619" y="124">10</text><text x="1785" y="124">11</text><text x="1951" y="124">12</text><text x="2117" y="124">13</text><text x="2283" y="124">14</text><text x="2449" y="124">15</text><text x="2615" y="124">16</text><text x="2781" y="124">17</text><text x="2947" y="124">18</text><text x="3113" y="124">19</text><text x="3279" y="124">20</text><text x="3445" y="124">21</text><text x="3611" y="124">22</text><text x="3777" y="124">23</text><text x="3943" y="124">24</text></g>
+</svg>
+<g fill="#ffffff" stroke="#cbd5e1"><rect height="102" rx="13" width="352" x="32" y="171"/><rect height="102" rx="13" width="352" x="404" y="171"/><rect height="102" rx="13" width="352" x="776" y="171"/><rect height="127" rx="13" width="536" x="32" y="289"/><rect height="127" rx="13" width="536" x="592" y="289"/><rect height="418" rx="13" width="1096" x="32" y="432"/></g>
+<g font-size="16" font-weight="bold"><text x="52" y="202">Demand</text><text x="424" y="202">Solar production</text><text x="796" y="202">Grid tariff</text><text x="52" y="320">Battery level</text><text x="612" y="320">Reward</text></g>
+<g font-size="29" font-weight="bold"><text id="demand" x="52" y="246">—</text><text id="solar" x="424" y="246">—</text><text id="tariff" x="796" y="246">—</text><text id="battery-level" x="52" y="358">—</text><text id="reward" x="612" y="358">—</text></g>
+<g fill="#475569" font-size="14"><text x="108" y="246">kWh</text><text x="480" y="246">kWh</text><text x="852" y="246">CU/kWh</text><text x="94" y="358">/ 6 kWh</text><text x="692" y="358">CU</text><text x="612" y="391">Negative cost of the last completed slot</text></g>
+<rect fill="#e2e8f0" height="16" rx="8" width="360" x="52" y="377"/><rect fill="#0f766e" height="16" id="battery-gauge" rx="8" width="0" x="52" y="377"/>
+<text font-size="22" font-weight="bold" x="52" y="465">Daily profiles</text>
+<path d="M 88 510 V 780 M 256 510 V 780 M 424 510 V 780 M 592 510 V 780 M 760 510 V 780 M 928 510 V 780 M 1096 510 V 780" fill="none" stroke="#e2e8f0" stroke-dasharray="3 5"/>
+<rect fill="#ccfbf1" height="280" id="profile-slot" rx="4" width="42" x="88" y="507"/>
+<path d="M 88 516 H 1096 M 88 538 H 1096 M 88 582 H 1096 M 88 626 H 1096 M 88 670 H 1096 M 88 716 H 1096 M 88 748 H 1096 M 88 780 H 1096" fill="none" stroke="#cbd5e1"/>
+<g fill="#475569" font-size="13"><text x="52" y="499">Energy (kWh per slot)</text><text x="52" y="701">Grid tariff (CU/kWh)</text><g text-anchor="end"><text x="77" y="520">7</text><text x="77" y="542">6</text><text x="77" y="586">4</text><text x="77" y="630">2</text><text x="77" y="674">0</text><text x="77" y="720">4</text><text x="77" y="752">2</text><text x="77" y="784">0</text></g></g>
+<g fill="none" stroke-linejoin="round" stroke-width="3">
+<path d="M 88 626 H 298 V 604 H 340 V 582 H 382 V 560 H 466 V 582 H 760 V 560 H 844 V 538 H 928 V 560 H 970 V 582 H 1012 V 604 H 1054 V 626 H 1096" stroke="#1d4ed8"/>
+<path d="M 88 670 H 382 V 648 H 424 V 626 H 466 V 604 H 508 V 582 H 550 V 560 H 634 V 582 H 676 V 604 H 718 V 626 H 760 V 648 H 802 V 670 H 1096" stroke="#b45309" stroke-dasharray="7 4"/>
+<path d="M 88 764 H 340 V 748 H 382 V 732 H 466 V 748 H 760 V 732 H 802 V 716 H 928 V 732 H 970 V 748 H 1012 V 764 H 1096" stroke="#6d28d9"/>
+<path d="M 310 494 H 334" stroke="#1d4ed8"/><path d="M 510 494 H 534" stroke="#b45309" stroke-dasharray="7 4"/>
+</g>
+<circle cx="109" cy="626" fill="#ffffff" id="profile-demand" r="8" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="109" cy="670" fill="#b45309" id="profile-solar" r="4" stroke="#ffffff" stroke-width="1"/>
+<circle cx="109" cy="764" fill="#6d28d9" id="profile-tariff" r="5" stroke="#ffffff" stroke-width="2"/>
+<g fill="#475569" font-size="13"><text x="342" y="499">Nominal demand</text><text x="542" y="499">Nominal solar</text><circle cx="737" cy="494" fill="#ffffff" r="6" stroke="#1d4ed8" stroke-width="2"/><circle cx="754" cy="494" fill="#b45309" r="4"/><text x="768" y="499">Observed values</text><rect fill="#ccfbf1" height="16" rx="3" width="16" x="941" y="485"/><text x="965" y="499">Current time slot</text></g>
+<g fill="#475569" font-size="13" text-anchor="middle"><text x="88" y="808">00:00</text><text x="256" y="808">04:00</text><text x="424" y="808">08:00</text><text x="592" y="808">12:00</text><text x="760" y="808">16:00</text><text x="928" y="808">20:00</text><text x="1096" y="808">24:00</text><text x="592" y="832">Time slot start</text></g>
+</g>
+</svg>

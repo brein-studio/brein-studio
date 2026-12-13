@@ -1,0 +1,255 @@
+{
+  "schema": "brein-simb-bridge/v1",
+  "actions": [
+    {
+      "name": "delta_-2",
+      "outcomes": [
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-2&next_demand_level=low&next_solar_level=low",
+          "weight": 0.05
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-2&next_demand_level=low&next_solar_level=normal",
+          "weight": 0.1
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-2&next_demand_level=low&next_solar_level=high",
+          "weight": 0.05
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-2&next_demand_level=normal&next_solar_level=low",
+          "weight": 0.15
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-2&next_demand_level=normal&next_solar_level=normal",
+          "weight": 0.3
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-2&next_demand_level=normal&next_solar_level=high",
+          "weight": 0.15
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-2&next_demand_level=high&next_solar_level=low",
+          "weight": 0.05
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-2&next_demand_level=high&next_solar_level=normal",
+          "weight": 0.1
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-2&next_demand_level=high&next_solar_level=high",
+          "weight": 0.05
+        }
+      ]
+    },
+    {
+      "name": "delta_-1",
+      "outcomes": [
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-1&next_demand_level=low&next_solar_level=low",
+          "weight": 0.05
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-1&next_demand_level=low&next_solar_level=normal",
+          "weight": 0.1
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-1&next_demand_level=low&next_solar_level=high",
+          "weight": 0.05
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-1&next_demand_level=normal&next_solar_level=low",
+          "weight": 0.15
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-1&next_demand_level=normal&next_solar_level=normal",
+          "weight": 0.3
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-1&next_demand_level=normal&next_solar_level=high",
+          "weight": 0.15
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-1&next_demand_level=high&next_solar_level=low",
+          "weight": 0.05
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-1&next_demand_level=high&next_solar_level=normal",
+          "weight": 0.1
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=-1&next_demand_level=high&next_solar_level=high",
+          "weight": 0.05
+        }
+      ]
+    },
+    {
+      "name": "delta_0",
+      "outcomes": [
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=0&next_demand_level=low&next_solar_level=low",
+          "weight": 0.05
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=0&next_demand_level=low&next_solar_level=normal",
+          "weight": 0.1
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=0&next_demand_level=low&next_solar_level=high",
+          "weight": 0.05
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=0&next_demand_level=normal&next_solar_level=low",
+          "weight": 0.15
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=0&next_demand_level=normal&next_solar_level=normal",
+          "weight": 0.3
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=0&next_demand_level=normal&next_solar_level=high",
+          "weight": 0.15
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=0&next_demand_level=high&next_solar_level=low",
+          "weight": 0.05
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=0&next_demand_level=high&next_solar_level=normal",
+          "weight": 0.1
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=0&next_demand_level=high&next_solar_level=high",
+          "weight": 0.05
+        }
+      ]
+    },
+    {
+      "name": "delta_1",
+      "outcomes": [
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=1&next_demand_level=low&next_solar_level=low",
+          "weight": 0.05
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=1&next_demand_level=low&next_solar_level=normal",
+          "weight": 0.1
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=1&next_demand_level=low&next_solar_level=high",
+          "weight": 0.05
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=1&next_demand_level=normal&next_solar_level=low",
+          "weight": 0.15
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=1&next_demand_level=normal&next_solar_level=normal",
+          "weight": 0.3
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=1&next_demand_level=normal&next_solar_level=high",
+          "weight": 0.15
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=1&next_demand_level=high&next_solar_level=low",
+          "weight": 0.05
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=1&next_demand_level=high&next_solar_level=normal",
+          "weight": 0.1
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=1&next_demand_level=high&next_solar_level=high",
+          "weight": 0.05
+        }
+      ]
+    },
+    {
+      "name": "delta_2",
+      "outcomes": [
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=2&next_demand_level=low&next_solar_level=low",
+          "weight": 0.05
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=2&next_demand_level=low&next_solar_level=normal",
+          "weight": 0.1
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=2&next_demand_level=low&next_solar_level=high",
+          "weight": 0.05
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=2&next_demand_level=normal&next_solar_level=low",
+          "weight": 0.15
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=2&next_demand_level=normal&next_solar_level=normal",
+          "weight": 0.3
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=2&next_demand_level=normal&next_solar_level=high",
+          "weight": 0.15
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=2&next_demand_level=high&next_solar_level=low",
+          "weight": 0.05
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=2&next_demand_level=high&next_solar_level=normal",
+          "weight": 0.1
+        },
+        {
+          "operation": "manage_slot",
+          "predicateContains": "delta=2&next_demand_level=high&next_solar_level=high",
+          "weight": 0.05
+        }
+      ]
+    }
+  ]
+}
