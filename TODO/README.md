@@ -1,4 +1,6 @@
-# Projet — Environnement d’apprentissage par renforcement pour un robot d’exploration planétaire
+# Projet 
+
+## Environnement d’apprentissage par renforcement pour un robot d’exploration planétaire
 
 Ce projet s’appuie sur l’étude de cas *A Planetary Rover* proposée dans le cadre de la conférence ABZ 2026. Le robot évolue de manière semi-autonome sur un terrain comportant des obstacles, des points d’intérêt à inspecter selon un ordre de priorité et des stations de recharge. Il doit accomplir sa mission tout en évitant les collisions et en préservant suffisamment d’énergie pour atteindre une station de recharge. Il doit également être capable de réagir à des événements imprévus, tels que des pannes, des difficultés de déplacement ou des problèmes de communication avec la station terrestre.
 
@@ -12,6 +14,8 @@ L’objectif du projet est de concevoir et de développer un environnement d’a
 - Une documentation des choix de modélisation, des hypothèses et des limites, accompagnée du code source et des éléments nécessaires à la reproduction des expériences.
 
 ## Fonctions attendues
+
+L'énoncé est volontairement large, les exigences seront discutées avec les étudiants, et décidées au fur et à mesure de la progressiont du projet. Un développement agile est préconisé. 
 
 On voudrait prioritairement développer les trois fonctionnalités suivantes :
 - Navigation autonome et accomplissement des missions : le robot doit apprendre à se déplacer sur un terrain comportant des obstacles, à atteindre différents points d’intérêt selon leur priorité et à optimiser ses déplacements. L’environnement pourra intégrer des incertitudes liées à la perception des obstacles, à la localisation et à l’exécution des déplacements.
